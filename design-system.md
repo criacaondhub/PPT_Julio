@@ -36,7 +36,7 @@ Isto é uma **apresentação de slides web**, não uma landing page. Leia esta s
 | 7 | dado-velocidade | Escuro | 24 | touchpoint | Claro |
 | 8 | crm | Claro · container largo | 25 | cadencia | Escuro · container largo |
 | 9 | processo | Claro · container largo | 26 | roteiro | Escuro |
-| 10 | conta-1 | Claro | 27 | motivos-perda | Claro · container largo |
+| 10 | conta-1 | Claro · container largo | 27 | motivos-perda | Claro · container largo |
 | 11 | conta-2 | **Acento** | 28 | curso-igual | Claro |
 | 12 | conta-3 | Claro | 29 | numeros | Claro |
 | 13 | duas-etapas | Claro | 30 | multiplica | Claro |
@@ -179,7 +179,7 @@ Mantém o espaçamento entre letras e a altura de linha do site, ampliados para 
 | Token | Valor | Uso |
 |---|---|---|
 | `max-w-stage` | **1440px** | Container padrão, centralizado no palco (240px de margem lateral) |
-| `max-w-stage-wide` | **1680px** | Container largo (120px de margem) — só nos slides 8, 9, 20, 25 e 27 |
+| `max-w-stage-wide` | **1680px** | Container largo (120px de margem) — só nos slides 8, 9, 10, 20, 25 e 27 |
 | `px-stage-x` / `px-stage-x-wide` | 240px / 120px | Margens laterais equivalentes aos containers acima |
 | `py-stage-y` | 96px | Área segura no topo e na base do slide |
 | `gap-heading` / `mt-heading` | 56px | Do título (bloco eyebrow + h2 + lead) até o conteúdo |
