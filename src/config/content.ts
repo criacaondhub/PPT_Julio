@@ -66,7 +66,7 @@ export const MAOS = {
     'Quantos fecharam o protocolo/serviço depois da consulta?',
     'Por que você perdeu cada um dos outros?',
   ],
-  final: 'Quem ainda está com a mão levantada?',
+  final: 'Quem ainda está\ncom a mão levantada?',
 } as const
 
 /* ── 03 · quem-sou ──────────────────────────────────────── */

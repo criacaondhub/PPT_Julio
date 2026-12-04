@@ -15,40 +15,43 @@ export function S02Maos() {
 
   return (
     <Slide surface="dark" backdrop={<AuroraBackdrop anchor="top-right" />}>
-      <SlideHeader title={title} />
+      {/* Bloco único centralizado: título → perguntas → frase final, com respiros fixos */}
+      <div className="my-auto">
+        <SlideHeader title={title} />
 
-      <div className="mt-heading flex flex-col gap-7">
-        {questions.map((q, i) => {
-          const at = i + 1
-          return (
-            <Fragment key={q} at={at}>
-              {/* Pergunta anterior perde força quando a próxima aparece */}
-              <div
-                className={cn(
-                  'flex items-baseline gap-8 transition-opacity duration-500',
-                  step > at ? 'opacity-35' : 'opacity-100',
-                )}
-              >
-                <span className="w-16 shrink-0 font-mono text-h3 font-semibold text-accent-on-dark tabular-nums">
-                  {String(at).padStart(2, '0')}
-                </span>
-                <p className="text-h3 font-medium text-on-dark">
-                  <RichText text={q} />
-                </p>
-              </div>
-            </Fragment>
-          )
-        })}
+        <div className="mt-heading flex flex-col gap-6">
+          {questions.map((q, i) => {
+            const at = i + 1
+            return (
+              <Fragment key={q} at={at}>
+                {/* Pergunta anterior perde força quando a próxima aparece */}
+                <div
+                  className={cn(
+                    'flex items-baseline gap-8 transition-opacity duration-500',
+                    step > at ? 'opacity-35' : 'opacity-100',
+                  )}
+                >
+                  <span className="w-16 shrink-0 font-mono text-h3 font-semibold text-accent-on-dark tabular-nums">
+                    {String(at).padStart(2, '0')}
+                  </span>
+                  <p className="text-h3 font-medium text-on-dark">
+                    <RichText text={q} />
+                  </p>
+                </div>
+              </Fragment>
+            )
+          })}
+        </div>
+
+        <Fragment at={5} className="mt-16 border-t border-on-dark/15 pt-12">
+          <div className="flex items-center gap-8">
+            <TbHandStop className="size-[88px] shrink-0 text-accent-on-dark" aria-hidden />
+            <p className="text-h2 font-semibold text-accent-on-dark">
+              <RichText text={final} />
+            </p>
+          </div>
+        </Fragment>
       </div>
-
-      <div className="flex-1" />
-
-      <Fragment at={5}>
-        <p className="flex items-center gap-6 text-h2 font-semibold text-accent-on-dark">
-          <TbHandStop className="size-[72px] shrink-0" aria-hidden />
-          {final}
-        </p>
-      </Fragment>
     </Slide>
   )
 }
