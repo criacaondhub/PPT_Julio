@@ -13,7 +13,7 @@ export function S04Definicao() {
 
   return (
     <Slide surface="light">
-      <SlideHeader title={title} />
+      <SlideHeader title={title} className="items-center text-center" />
 
       {/* Coluna do meio mais larga: o "Passa por" tem o título longo, e os três cards ficam com a mesma altura útil */}
       <div className="my-auto grid grid-cols-[1fr_auto_1.45fr_auto_1fr] items-stretch gap-6">
