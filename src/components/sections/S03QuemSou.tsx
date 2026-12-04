@@ -76,7 +76,7 @@ export function S03QuemSou() {
               src={c.logo}
               alt={c.name}
               className={cn('w-auto opacity-85', c.mono && 'brightness-0 invert')}
-              style={{ height: c.height }}
+              style={{ height: c.height, translate: `0 ${'offsetY' in c ? c.offsetY : 0}px` }}
             />
           ))}
         </div>

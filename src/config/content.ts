@@ -96,7 +96,7 @@ export const QUEM_SOU = {
   // `height`: altura em px do palco, ajustada para os quatro terem o mesmo peso visual.
   clients: [
     { name: 'Grupo Carrefour Brasil', logo: 'assets/carrefour-logo-1.svg', height: 56, mono: true },
-    { name: 'Makita', logo: 'assets/makita-logo-branco.svg', height: 46, mono: false },
+    { name: 'Makita', logo: 'assets/makita-logo-branco.svg', height: 32, mono: false, offsetY: -2 },
     { name: 'Vetnil', logo: 'assets/Vetnil_idIeOavBCd_0.png', height: 28, mono: false },
     { name: 'Qiagen', logo: 'assets/Qiagen_Logo.svg', height: 56, mono: true },
   ],
