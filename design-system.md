@@ -31,7 +31,7 @@ Isto é uma **apresentação de slides web**, não uma landing page. Leia esta s
 | 2 | maos | Escuro | 19 | confirmacao | Claro |
 | 3 | quem-sou | Escuro | 20 | modelo | Claro · container largo |
 | 4 | definicao | Claro | 21 | vou-pensar-maos | Escuro |
-| 5 | dado-whatsapp | Claro | 22 | vou-pensar | Claro |
+| 5 | dado-whatsapp | **Escuro** (definido pelo usuário) | 22 | vou-pensar | Claro |
 | 6 | dado-jornada | Claro | 23 | provocacao | Escuro |
 | 7 | dado-velocidade | Escuro | 24 | touchpoint | Claro |
 | 8 | crm | Claro · container largo | 25 | cadencia | Escuro · container largo |

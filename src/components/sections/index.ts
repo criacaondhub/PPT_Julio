@@ -39,7 +39,7 @@ export const SLIDES: SlideDef[] = [
   { id: 'maos', surface: 'dark', steps: 5, Component: S02Maos },
   { id: 'quem-sou', surface: 'dark', steps: 0, Component: S03QuemSou },
   { id: 'definicao', surface: 'light', steps: 0, Component: S04Definicao },
-  { id: 'dado-whatsapp', surface: 'light', steps: 0, Component: S05DadoWhatsapp },
+  { id: 'dado-whatsapp', surface: 'dark', steps: 0, Component: S05DadoWhatsapp },
   { id: 'dado-jornada', surface: 'light', steps: 0, Component: S06DadoJornada },
   { id: 'dado-velocidade', surface: 'dark', steps: 0, Component: S07DadoVelocidade },
   { id: 'crm', surface: 'light', steps: 0, Component: S08Crm },
