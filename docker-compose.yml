@@ -8,7 +8,7 @@ services:
     image: proposta-julio-plano2027:latest
     build: .
     networks:
-      - ⚠️NOME_DA_REDE
+      - nddNet
     deploy:
       mode: replicated
       replicas: 1
@@ -29,7 +29,6 @@ services:
         - traefik.http.services.proposta-julio-plano2027.loadbalancer.passHostHeader=true
 
 networks:
-  # ⚠️ PENDENTE: nome exato da rede externa do Traefik na VPS
-  ⚠️NOME_DA_REDE:
-    name: ⚠️NOME_DA_REDE
+  nddNet:
+    name: nddNet
     external: true
