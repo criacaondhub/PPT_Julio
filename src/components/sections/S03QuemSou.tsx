@@ -1,0 +1,96 @@
+import { motion } from 'framer-motion'
+import { AuroraBackdrop } from '@/components/ui/AuroraBackdrop'
+import { Avatar } from '@/components/ui/Extras'
+import { CountUp } from '@/components/ui/Numbers'
+import { RevealHeadline } from '@/components/ui/RevealHeadline'
+import { RichText } from '@/components/ui/RichText'
+import { Rise } from '@/components/ui/Rise'
+import { Slide } from '@/components/ui/Slide'
+import { QUEM_SOU } from '@/config/content'
+import { EASE } from '@/lib/motion'
+
+const PHOTO_MASK =
+  'linear-gradient(to right, #000 62%, transparent 100%), linear-gradient(to top, transparent 0%, #000 16%)'
+
+/** Foto de composição sangrando à esquerda, dissolvendo no fundo (design-system.md §4). */
+function BleedPhoto() {
+  const { photo } = QUEM_SOU
+  return (
+    <motion.img
+      src={photo.src}
+      alt={photo.alt}
+      className="absolute inset-y-0 left-0 h-full w-[640px] object-cover object-[center_20%]"
+      style={{ maskImage: PHOTO_MASK, WebkitMaskImage: PHOTO_MASK, maskComposite: 'intersect', WebkitMaskComposite: 'source-in' }}
+      initial={{ opacity: 0, scale: 1.06 }}
+      animate={{ opacity: 1, scale: 1 }}
+      transition={{ duration: 1.4, ease: EASE }}
+    />
+  )
+}
+
+/** 03 · Quem sou — Escuro */
+export function S03QuemSou() {
+  const { name, lead, bio, nd, stats, clientsLabel, clients, experts } = QUEM_SOU
+
+  return (
+    <Slide surface="dark" backdrop={<AuroraBackdrop anchor="bottom-right" />} bleed={<BleedPhoto />} className="pl-[480px]">
+      <RevealHeadline as="h2" parts={[{ text: name }]} className="text-h2 text-on-dark" delay={0.3} />
+      <Rise base={0.5} className="mt-3 text-lead text-on-dark/70">
+        <p>{lead}</p>
+      </Rise>
+
+      <div className="mt-7 flex flex-col gap-2.5">
+        {bio.map((line, i) => (
+          <Rise key={line} d={i} base={0.65} className="flex items-baseline gap-4 text-body-sm text-on-dark/70">
+            <span className="size-2 shrink-0 -translate-y-1 rounded-pill bg-accent-on-dark" aria-hidden />
+            <p>
+              <RichText text={line} />
+            </p>
+          </Rise>
+        ))}
+      </div>
+
+      <Rise base={1.3} className="mt-7 flex flex-col gap-6 border-t border-on-dark/15 pt-6">
+        <p className="text-body-sm text-on-dark/70">
+          <RichText text={nd} />
+        </p>
+
+        <div className="flex gap-14">
+          {stats.map((s, i) => (
+            <div key={s.label}>
+              <p className="text-h2-sm font-semibold text-accent-on-dark">
+                <CountUp value={s.value} delay={1.4 + i * 0.12} />
+              </p>
+              <p className="mt-1 text-caption text-on-dark/60">{s.label}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="flex items-center gap-2.5">
+          <p className="mr-2 text-caption text-on-dark/60">{clientsLabel}</p>
+          {clients.map((c) => (
+            <p key={c} className="rounded-pill border border-on-dark/20 bg-on-dark/5 px-4 py-1.5 text-caption font-semibold whitespace-nowrap text-on-dark">
+              {c}
+            </p>
+          ))}
+        </div>
+
+        <div className="flex items-center gap-9">
+          {experts.map((e) => (
+            <div key={e.name} className="flex items-center gap-4">
+              <Avatar
+                src={'photo' in e ? e.photo : undefined}
+                initials={'initials' in e ? e.initials : undefined}
+                alt={e.name.replace('\n', ' ')}
+                size={64}
+              />
+              <p className="text-body-sm leading-tight text-on-dark">
+                <RichText text={e.name} />
+              </p>
+            </div>
+          ))}
+        </div>
+      </Rise>
+    </Slide>
+  )
+}

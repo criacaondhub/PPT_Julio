@@ -1,14 +1,11 @@
 import { motion } from 'framer-motion'
 import type { ElementType } from 'react'
+import type { HeadlinePart } from '@/lib/headline'
 import { EASE } from '@/lib/motion'
 import { cn } from '@/lib/utils'
 
-export type HeadlinePart = { text: string; highlight?: boolean } | { br: true }
-
 type Token = { space: true } | { word: string; index: number }
 type Segment = { br: true } | { highlight?: boolean; tokens: Token[] }
-
-const WORD_GAP = 0.06
 
 /** Quebra as partes em palavras, numerando cada uma na ordem de leitura. */
 function tokenize(parts: readonly HeadlinePart[]): { segments: Segment[]; totalWords: number } {
@@ -33,6 +30,8 @@ interface RevealHeadlineProps {
   underline?: boolean
   underlineClassName?: string
   delay?: number
+  /** Intervalo entre palavras, em segundos */
+  gap?: number
 }
 
 /** Título revelado palavra por palavra, de baixo para cima, com máscara. */
@@ -44,6 +43,7 @@ export function RevealHeadline({
   underline,
   underlineClassName,
   delay = 0,
+  gap = 0.06,
 }: RevealHeadlineProps) {
   const { segments, totalWords } = tokenize(parts)
 
@@ -60,7 +60,7 @@ export function RevealHeadline({
             className="inline-block"
             initial={{ y: '115%' }}
             animate={{ y: 0 }}
-            transition={{ duration: 0.9, ease: EASE, delay: delay + t.index * WORD_GAP }}
+            transition={{ duration: 0.9, ease: EASE, delay: delay + t.index * gap }}
           >
             {t.word}
           </motion.span>
@@ -88,7 +88,7 @@ export function RevealHeadline({
                 )}
                 initial={{ scaleX: 0 }}
                 animate={{ scaleX: 1 }}
-                transition={{ duration: 1, ease: EASE, delay: delay + totalWords * WORD_GAP + 0.45 }}
+                transition={{ duration: 1, ease: EASE, delay: delay + totalWords * gap + 0.45 }}
               />
             )}
           </span>

@@ -8,5 +8,12 @@ export interface DeckState {
 }
 
 export const DeckContext = createContext<DeckState>({ step: 0 })
-
 export const useDeck = () => useContext(DeckContext)
+
+/** Superfície do slide atual — os componentes escolhem cores a partir dela. */
+export const SurfaceContext = createContext<Surface>('light')
+export const useSurface = () => useContext(SurfaceContext)
+
+/** Falso enquanto o elemento está dentro de um Fragment ainda não revelado. */
+export const VisibleContext = createContext(true)
+export const useVisible = () => useContext(VisibleContext)

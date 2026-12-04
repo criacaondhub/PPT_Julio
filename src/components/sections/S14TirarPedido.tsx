@@ -1,0 +1,36 @@
+import { RevealHeadline } from '@/components/ui/RevealHeadline'
+import { RichText } from '@/components/ui/RichText'
+import { Rise } from '@/components/ui/Rise'
+import { Slide } from '@/components/ui/Slide'
+import { Eyebrow } from '@/components/ui/SlideHeader'
+import { TIRAR_PEDIDO } from '@/config/content'
+
+/** 14 · Secretária sem treinamento não vende. Tira pedido. — Claro (frase de impacto) */
+export function S14TirarPedido() {
+  const { eyebrow, line1, line2, lead } = TIRAR_PEDIDO
+
+  return (
+    <Slide surface="light">
+      <div className="flex-1" />
+      <Rise base={0.1}>
+        <Eyebrow>{eyebrow}</Eyebrow>
+      </Rise>
+
+      <RevealHeadline as="h2" parts={[{ text: line1 }]} className="mt-8 text-h2 text-text" delay={0.2} gap={0.05} />
+      <RevealHeadline
+        as="p"
+        parts={[{ text: line2, highlight: true }]}
+        className="mt-2 text-display font-semibold"
+        highlightClassName="text-accent"
+        delay={0.75}
+      />
+
+      <Rise base={1.6} className="mt-12 text-lead text-text-body">
+        <p>
+          <RichText text={lead} />
+        </p>
+      </Rise>
+      <div className="flex-1" />
+    </Slide>
+  )
+}
