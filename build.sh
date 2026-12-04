@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Deploy da palestra Plano 2027 · Julio Lara na VPS (Swarm + Traefik, rede nddNet).
 # Publicada em https://novadimensaohub.com.br/proposta-julio-plano2027/
-# Uso, na pasta do projeto na VPS:  bash .build
+# Uso, na pasta do projeto na VPS:  bash build.sh  (ou ./build.sh)
 set -euo pipefail
 
 # O Swarm nomeia o serviço como <STACK>_<SERVICE>; o serviço no docker-compose.yml
