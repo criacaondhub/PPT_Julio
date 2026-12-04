@@ -30,7 +30,7 @@ export const PHOTO_SEAL = {
 } as const
 
 const SPEAKER = {
-  name: 'Júlio Lara',
+  name: 'Julio Lara',
   role: 'CEO e fundador da Nova Dimensão',
   handle: '@_juliolara',
 } as const
@@ -73,7 +73,7 @@ export const MAOS = {
 export const QUEM_SOU = {
   photo: {
     src: 'assets/julio-lara-palco.jpg',
-    alt: 'Júlio Lara, de terno escuro e camisa branca, diante de uma cortina escura',
+    alt: 'Julio Lara, de terno escuro e camisa branca, diante de uma cortina escura',
   },
   name: SPEAKER.name,
   lead: `${SPEAKER.role} · ${SPEAKER.handle}`,

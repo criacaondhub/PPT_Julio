@@ -44,7 +44,7 @@ export function S33Encerramento() {
 
       {/* Rodapé: assinatura */}
       <Rise base={2.2} className="flex items-center gap-6 border-t border-on-dark/15 pt-8">
-        <Avatar src={speakerPhoto} alt="Júlio Lara" size={64} />
+        <Avatar src={speakerPhoto} alt="Julio Lara" size={64} />
         <p className="text-body-sm text-on-dark/70">{thanks}</p>
         <img src={logo.src} alt={logo.alt} className="ml-auto h-[72px] w-auto" />
       </Rise>
