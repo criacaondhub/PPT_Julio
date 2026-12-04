@@ -27,7 +27,7 @@ Isto é uma **apresentação de slides web**, não uma landing page. Leia esta s
 
 | # | id | Superfície | # | id | Superfície |
 |---|---|---|---|---|---|
-| 1 | cover | Escuro | 18 | no-show | Claro |
+| 1 | cover | Escuro | 18 | no-show | Claro · container largo |
 | 2 | maos | Escuro | 19 | confirmacao | Claro |
 | 3 | quem-sou | Escuro | 20 | modelo | Claro · container largo |
 | 4 | definicao | Claro | 21 | vou-pensar-maos | Escuro |
@@ -179,7 +179,7 @@ Mantém o espaçamento entre letras e a altura de linha do site, ampliados para 
 | Token | Valor | Uso |
 |---|---|---|
 | `max-w-stage` | **1440px** | Container padrão, centralizado no palco (240px de margem lateral) |
-| `max-w-stage-wide` | **1680px** | Container largo (120px de margem) — só nos slides 8, 9, 10, 20, 25 e 27 |
+| `max-w-stage-wide` | **1680px** | Container largo (120px de margem) — só nos slides 8, 9, 10, 18, 20, 25 e 27 |
 | `px-stage-x` / `px-stage-x-wide` | 240px / 120px | Margens laterais equivalentes aos containers acima |
 | `py-stage-y` | 96px | Área segura no topo e na base do slide |
 | `gap-heading` / `mt-heading` | 56px | Do título (bloco eyebrow + h2 + lead) até o conteúdo |

@@ -334,7 +334,7 @@ export const TIRAR_PEDIDO = {
 /* ── 15 · criterios ─────────────────────────────────────── */
 export const CRITERIOS = {
   eyebrow: 'Etapa 1 · Qualificação',
-  title: 'O que a secretária precisa descobrir\nantes da consulta.',
+  title: 'O que a secretária precisa\ndescobrir antes da consulta.',
   cards: [
     { title: 'Ele só busca preço?', body: 'Preço é o principal critério de decisão dele?' },
     { title: 'Já passou por outros médicos?', body: 'O que fez, com quem, e por que não resolveu?' },
