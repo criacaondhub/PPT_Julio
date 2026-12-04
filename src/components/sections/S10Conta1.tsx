@@ -45,9 +45,9 @@ function CalcRow({ row, index, final }: { row: Row; index: number; final: boolea
   const values = row.filter(isValue)
   const ops = row.filter(isOp)
 
-  // Conta de 3 termos (A op B = R) ou de 2 termos (A = R): o resultado sempre na última coluna.
-  const [a, b, result] = values.length === 3 ? values : [values[0], undefined, values[1]]
-  const [op1, op2] = values.length === 3 ? ops : [undefined, ops[0]]
+  // Conta de 3 termos (A op B = R) ou de 2 termos (A = R, ocupando as primeiras colunas, sem vão no meio).
+  const [a, b, result] = values.length === 3 ? values : [values[0], values[1], undefined]
+  const [op1, op2] = values.length === 3 ? ops : [ops[0], undefined]
   const active = step >= values[0].at
 
   return (
