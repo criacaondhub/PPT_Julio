@@ -40,7 +40,7 @@ function DealCard({ deal }: { deal: Deal }) {
   )
 }
 
-/** 08 · WhatsApp é canal, não é CRM — Claro · container largo */
+/** 08 · WhatsApp não é CRM, é canal de comunicação — Claro · container largo */
 export function S08Crm() {
   const { title, stages, rulesLabel, rules } = CRM
 

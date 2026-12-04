@@ -29,7 +29,6 @@ export const SLIDE_IDS = [
   'cadencia',
   'roteiro',
   'motivos-perda',
-  'curso-igual',
   'numeros',
   'multiplica',
   'automacao',
@@ -53,7 +52,7 @@ Gancho com a palestra anterior: “O Rafa acabou de mostrar como cobrar caro em 
 (clique) “Quantos leads chegaram na sua clínica no mês passado? Número, não ‘uns cem’.”
 (clique) “Quantos viraram consulta realizada? Não marcada: realizada.”
 (clique) “Desses, quantos fecharam o protocolo ou o serviço depois da consulta?”
-(clique) “E por que você perdeu cada um dos outros?”
+(clique) “Você sabe o motivo da perda de cada um dos leads do último mês?”
 
 (clique) Olhar a sala. “Quem ainda está com a mão levantada?” Pausa.
 
@@ -61,15 +60,15 @@ Gancho com a palestra anterior: “O Rafa acabou de mostrar como cobrar caro em 
 
   'quem-sou': `[ABERTURA · 1 min 30] Apresentação curta, sem ler o slide.
 
-“Eu sou o Júlio, CEO e fundador da Nova Dimensão. Mas antes de ser CEO, eu sou vendedor. Fechei o meu primeiro negócio aos 18 anos e, de lá para cá, são 11 anos de comercial. Já fechei negócio de micro empresa a multinacional, e já gerei mais de R$ 100 milhões em vendas, direta e indiretamente.”
+“Eu sou o Júlio, CEO e fundador da Nova Dimensão. Mas antes de ser CEO, eu sou vendedor. Fiz a minha primeira venda aos 17 anos e, de lá para cá, são 12 anos trabalhando com vendas: fui BDR, SDR, closer e gestor de vendas. Já fechei negócio de micro empresa a multinacional, e já gerei mais de R$ 100 milhões em vendas, direta e indiretamente.”
 
 “E eu quero tirar um mito da cabeça de vocês: vendas não é dom. É uma habilidade treinável. Assim como quem vai todo dia para a academia fica mais forte, quem treina vendas todo dia vende melhor. Isso vale para a sua secretária, e vale para vocês.”
 
-“A Nova Dimensão é um hub de marketing, vendas e tecnologia, com mais de 30 empresas da área da saúde. Trabalhamos com experts como o Gustavo, o Rafa, o El Professor da Oratória e o Marcelo Toledo. Ou seja: eu vejo todos os dias o que acontece com o lead depois que ele chega na clínica. E é disso que eu vou falar.”
+“A Nova Dimensão não é uma agência: é um hub de marketing, vendas e tecnologia, com mais de 20 pessoas no time e mais de 30 empresas da área da saúde. Sou sócio de grandes experts, como o Gustavo, o Rafa, o Daniel Lara e o Marcelo Toledo. Ou seja: eu vejo todos os dias o que acontece com o lead depois que ele chega na clínica. E é disso que eu vou falar.”
 
 Fotos do Gustavo e do Rafa: pendentes (estão com as iniciais).`,
 
-  'definicao': `[1 min] “Quero combinar uma definição com vocês. Venda não é o momento de passar a maquininha. A venda começa no instante em que o lead manda a primeira mensagem, e só termina quando ele paga. Tudo o que acontece no meio é processo comercial: a resposta, a qualificação, o agendamento, o comparecimento, a consulta e o follow-up. E cada etapa desse meio pode perder o paciente.”
+  'definicao': `[1 min] “Quero combinar uma definição com vocês. A venda não acontece no ato de passar o cartão ou com o Pix feito. A venda começa no instante em que o lead manda a primeira mensagem, e só termina quando ele paga. Tudo o que acontece no meio é processo comercial: a resposta, o follow-up, a qualificação, o agendamento, o no-show, o follow-up de novo, o comparecimento e a consulta realizada. E em cada etapa você perde potenciais pacientes.”
 
 “Vocês não precisam trazer o paciente, nem responder o WhatsApp, nem passar o cartão. Mas vocês precisam saber o que acontece em cada uma dessas etapas.”`,
 
@@ -91,7 +90,7 @@ Observação para você: o estudo da HBR é antigo (2011). Apresente como “o e
 
   'crm': `[1 min 30] CRM aqui é a ferramenta de gestão comercial, não o Conselho Regional de Medicina (dá para brincar com isso).
 
-“O WhatsApp é um canal de comunicação. Ele não é CRM. No WhatsApp, a conversa some na rolagem. No CRM, cada paciente é um card, e cada coluna é uma etapa da venda.”
+“O WhatsApp não é CRM. É um canal de comunicação. No WhatsApp, a conversa some na rolagem. No CRM, cada paciente é um card, e cada coluna é uma etapa da venda.”
 
 “Olhem os números no topo de cada coluna: da esquerda para a direita, isso é o seu funil. Entraram 100, fecharam 10. Com o CRM, você vê exatamente em que coluna o paciente está parando, e sabe o que treinar.”
 
@@ -103,7 +102,7 @@ Números e nomes são de exemplo. Não citar ferramentas pelo nome.`,
 
   'processo': `[2 min] “Este é o caminho de um paciente numa clínica. A chegada é marketing: busca, mapa, Instagram, anúncio. Isso o Dani aprofunda à tarde. Daqui para a direita, é comercial.”
 
-Passar etapa por etapa com uma pergunta: “Quem atende e em quanto tempo? Onde fica registrado: num caderno, no WhatsApp ou num CRM? O paciente marca? Aparece? E no fechamento, quem fala o preço?”
+Passar etapa por etapa com uma pergunta: “Quem atende e em quanto tempo? Onde fica registrado: num caderno, no WhatsApp ou num CRM? O paciente marca, e o médico recebe as informações de que precisa antes da consulta? Ele aparece, e houve encantamento durante a consulta? E no fechamento, quais objeções fizeram o paciente não fechar?”
 
 (cliques) “E é aqui que o dinheiro vaza. Primeiro, o contato que fica esquecido depois da primeira conversa. Segundo, o paciente que marca e não aparece: um terço das clínicas convive com mais de 11% de faltas. Terceiro, o famoso ‘vou pensar’, que some e ninguém chama de novo.”
 
@@ -133,6 +132,8 @@ Passar etapa por etapa com uma pergunta: “Quem atende e em quanto tempo? Onde 
 
 Da sua experiência: “Na prática, a gente vê clínicas com a base bem classificada passarem até dois meses só trabalhando o comercial, sem depender de lead novo.”
 
+“Antes de dizer que o tráfego não funciona: você já olhou a fundo para o seu comercial?”
+
 “Dados e informação organizada são a melhor coisa que vocês podem ter. Marketing traz o lead; o Dani vai mostrar à tarde como trazer o lead certo. Mas o que o comercial faz com ele é responsabilidade de quem vende.”`,
 
   'duas-etapas': `[1 min] “Toda venda de serviço acontece basicamente em duas etapas: qualificação e conversão.”
@@ -149,7 +150,9 @@ Da sua experiência: “Na prática, a gente vê clínicas com a base bem classi
 
 “Quem atende o seu WhatsApp precisa ser uma caçadora de oportunidades, orientada e treinada para vender, e não só para atender e cuidar da agenda.”`,
 
-  'criterios': `[QUALIFICAÇÃO · 1 min 30] “Qualificar não é perguntar o nome e marcar horário. A secretária precisa descobrir pelo menos seis coisas antes de o paciente sentar na frente de vocês.”
+  'criterios': `[QUALIFICAÇÃO · 1 min 30] Presente para foto.
+
+“Qualificar não é perguntar o nome e marcar horário. A secretária precisa descobrir pelo menos seis coisas antes de o paciente sentar na frente de vocês.”
 
 Passar os seis cards rapidamente, com ênfase em dois:
 • “Ele só busca preço? Paciente que chega perguntando só o preço já está dando sinal. Se você não é o mais barato, talvez ele não seja o seu paciente, e tudo bem.”
@@ -157,13 +160,13 @@ Passar os seis cards rapidamente, com ênfase em dois:
 
 “Cada médico precisa definir os seus critérios de qualificação. Quem não define, recebe qualquer um na agenda.”`,
 
-  'anamnese': `[2 min] Conceito-chave: usar a linguagem do médico.
+  'anamnese': `[2 min] Presente para foto. Conceito-chave: usar a linguagem do médico.
 
 “Vocês não prescrevem sem diagnóstico. Não existe conduta sem anamnese. Na venda é igual.”
 
 “Existe uma metodologia de vendas chamada SPIN Selling, criada por Neil Rackham a partir de pesquisa com milhares de visitas de vendas. Ela é usada em vendas complexas no mundo inteiro. E ela é, basicamente, uma anamnese.”
 
-“S de Situação, que é a história atual. P de Problema, a queixa principal. I de Implicação, as repercussões: é aqui que o paciente percebe o quanto aquilo dói e o quanto ele quer resolver. E N de Necessidade, a expectativa: o que seria um bom resultado, e para quando.”
+“S de Situação, que é a história atual. P de Problema, a queixa principal. I de Implicação, as repercussões: o quanto isso está afetando a vida dele, por que quer resolver agora e por que não resolveu antes. É aqui que o paciente percebe o quanto aquilo dói e o quanto ele quer resolver. E N de Necessidade, a expectativa: o que seria um bom resultado, e para quando.”
 
 “A Implicação é a pergunta que quase ninguém faz, e é a que gera urgência.”
 
@@ -188,7 +191,7 @@ Observação: nos EUA, dentistas e cirurgiões usam o SPIN na apresentação de 
 
 (clique) “Como evitar? Lembrete um dia antes e no dia, mesmo que a consulta seja de graça, para o paciente se comprometer. Sinal: se o seu no-show é alto, ou se você já é high ticket, vale cobrar. Quem quer passar com você não se opõe ao sinal, assim como não se opõe ao valor da consulta.”
 
-“E no-show tem dono: é responsabilidade de quem conduz o processo comercial fazer o paciente comparecer. Por isso, no número que vocês acompanham, eu quero ver consulta realizada, não consulta marcada.”`,
+“E no-show tem dono: é responsabilidade de quem agendou a consulta fazer o paciente comparecer. Por isso, no número que vocês acompanham, eu quero ver consulta realizada, não consulta marcada.”`,
 
   'confirmacao': `[NÃO DEIXAR ESCAPAR · 30 s] Presente para foto. Nomes e horários são de exemplo.
 
@@ -200,7 +203,7 @@ Observação: nos EUA, dentistas e cirurgiões usam o SPIN na apresentação de 
 
 “Vocês são o maior agente de vendas da clínica: o paciente compra de vocês, não da secretária. Vocês não precisam trazer o paciente, nem responder o WhatsApp, nem passar o cartão. Mas o convencimento passa por vocês.”
 
-“Juntando tudo, este é o processo comercial de uma clínica, de ponta a ponta. Primeiro, a demanda: conteúdo, tráfego pago e indicação. É o tema do Dani, à tarde. Segundo, a pré-venda: a secretária ou um SDR responde em 5 minutos, qualifica com a ficha, agenda, confirma e faz o follow-up. Terceiro, a venda: o médico é o closer, faz a anamnese, usa a autoridade e indica o protocolo. Se a clínica tiver uma gerente comercial, é ela quem apresenta o investimento. Quarto, o pós-venda: retorno, manutenção do protocolo e indicação.”
+“Juntando tudo, este é o processo comercial de uma clínica, de ponta a ponta. Primeiro, a demanda: conteúdo, tráfego pago e indicação. É o tema do Dani, à tarde. Segundo, a pré-venda: a secretária ou um SDR responde em 5 minutos, qualifica com a ficha, agenda, confirma e faz o follow-up. Terceiro, a venda: o médico é o closer, faz a anamnese, usa a autoridade e indica o protocolo. Se a clínica tiver uma gerente comercial, é ela quem apresenta o investimento. Quarto, o pós-venda: o time da clínica pede indicação, cuida do retorno e da manutenção do protocolo e coleta o pagamento.”
 
 “E dois laços. O pontilhado é a reativação: quem foi perdido volta para a pré-venda, com a cadência do motivo dele.”
 
@@ -218,9 +221,9 @@ Exemplo de como pedir no fechamento: “Ana, que bom que você decidiu começar.
 
   'vou-pensar': `[2 min] “Quando o paciente diz ‘vou pensar’, existe algo que fez ele pensar. Em geral é uma destas quatro coisas: se é o momento, se cabe no bolso, se é exatamente o que ele buscava, ou se ele está preparado para o pós, para a recuperação.”
 
-“O seu trabalho, ou de quem está fechando, é descobrir qual delas é. E a pergunta é simples, sem pressão: ‘Claro. Para eu te ajudar a pensar: o que exatamente você quer pensar?’”
+“O seu trabalho, ou de quem está fechando, é descobrir qual delas é. E a pergunta é simples, sem pressão: ‘Claro. Mas só para eu entender e te ajudar: no que exatamente você precisa pensar?’”
 
-“E quem cobra acima do mercado vai ouvir isto toda semana: ‘achei que o investimento era menor’. Primeiro, entenda a referência: menor quanto, onde viu, com quem. Segundo, compare o que está incluído, não o preço. Terceiro, volte para a dor que ele contou na anamnese: é aqui que a pergunta de Implicação vira argumento. E quarto: quem fecha precisa de uma política comercial clara, até onde pode ir em desconto e parcelamento. Acima disso, consulta você.”
+“E quem cobra acima do mercado vai ouvir isto toda semana: ‘achei que o investimento era menor’. Primeiro, entenda a referência: menor quanto, onde viu, com quem. Segundo, compare o que está incluído, não o preço. Terceiro, volte para a dor que ele contou na anamnese: é aqui que a pergunta de Implicação vira argumento. E quarto: quem fecha precisa de uma política comercial clara, até onde pode ir em desconto e parcelamento. Acima disso, consulta você. E quinto: se der desconto, condicione a indicações do ICP, o paciente ideal da clínica.”
 
 “O ideal é que o paciente decida no dia. Se não decidir, ele sai com o próximo passo marcado e o motivo registrado.”`,
 
@@ -276,16 +279,6 @@ Nomes e frases são de exemplo; cada clínica adapta para a sua especialidade.`,
 
 “Cada motivo tem a sua cadência e a sua periodicidade. É isso que transforma aqueles R$ 45 mil parados em venda.”`,
 
-  'curso-igual': `[1 min 30] Provocação: o médico é o dono do processo.
-
-“Quantos aqui já mandaram a secretária para um curso de vendas e ela voltou igual?”
-
-“Ela não voltou igual porque o curso era ruim. Voltou igual porque voltou sem um processo comercial criado, sem um plano das ações que tem que fazer, e sem ninguém acompanhando e revisando. E isso, gente, é responsabilidade de vocês.”
-
-“Quatro coisas mudam isso. Processo escrito: as etapas, os critérios de qualificação e os roteiros. Rotina diária: o CRM mostra as tarefas do dia. Role play: treinar as objeções antes de ouvir do paciente. E cliente oculto: alguém de fora manda mensagem e liga para a sua clínica, para você ver o que o paciente realmente vive. E medir o que mudou: no processo, na execução e no resultado. Feeling não é regra de análise.”
-
-“Não tem tempo? Tudo bem: você pode contar com parceiros. Uma agência, um serviço de implementação comercial e acompanhamento, uma consultoria ou uma mentoria podem desenhar o processo, garantir que ele está sendo seguido e te trazer os números. Mas a gestão, e a decisão, continuam sendo suas.”`,
-
   'numeros': `[GESTÃO · 1 min 30] Provocação em duas frentes.
 
 “Na esquerda, o que quase todo médico olha: faturamento, agenda cheia, consultas marcadas e a pergunta ‘o marketing trouxe lead?’. São números de resultado. Eles dizem que algo está errado, mas não dizem onde.”
@@ -322,9 +315,13 @@ Não citar ferramentas pelo nome.`,
 
   'encerramento': `[FECHAMENTO · 1 min] Fala final, devagar:
 
-“Se vocês levarem só três coisas daqui: qualifiquem antes de falar do protocolo, porque a anamnese vem antes da conduta. Descubram o que é o ‘vou pensar’ e tratem na hora. E nenhum paciente perdido sem motivo: cada motivo tem a sua cadência.”
+“E médico, entenda: todo mundo é vendedor, inclusive você.”
 
-“A venda começa no ‘oi’ e termina no pagamento. O que acontece no meio é responsabilidade de vocês. À tarde, o Dani, meu sócio, mostra como fazer chegar mais ‘ois’ certos. Obrigado!”
+Pausa.
+
+“Portanto, a responsabilidade do seu resultado passa pelas suas mãos.”
+
+“À tarde, o Dani, meu sócio, mostra como fazer chegar mais ‘ois’ certos. Obrigado!”
 
 Este slide também funciona para foto.`,
 }

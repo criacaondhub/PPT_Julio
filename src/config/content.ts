@@ -17,12 +17,12 @@ export const CONFIG = {
 export { NOTES, SLIDE_IDS, type SlideId } from './notes'
 
 export const DECK = {
-  title: 'Como aumentar sua taxa de conversão — Plano 2027',
+  title: 'Estratégias e processos comerciais que geram resultados exponenciais — Plano 2027',
   /** Dica de atalhos que aparece ao abrir e some sozinha */
   hint: '← → navegar · F tela cheia · N notas',
 } as const
 
-/** Selo dos slides que a plateia pode fotografar (17, 19, 25, 26, 27). */
+/** Selo dos slides que a plateia pode fotografar (15, 16, 17, 19, 25, 26, 27). */
 export const PHOTO_SEAL = {
   label: 'Pode tirar foto',
 } as const
@@ -42,16 +42,14 @@ export const LOGO = {
 export const COVER = {
   logo: LOGO.onDark,
   host: 'Dr. Gustavo Sá',
-  // Original: "Como aumentar sua <hl>taxa de conversão</hl><br>com estratégias comerciais".
-  // Quebras ajustadas para o título de 104px caber no container de 1440px.
+  // Quebras ajustadas para o título de 104px caber no container de 1440px; sem subtítulo.
   title: [
-    { text: 'Como aumentar sua' },
+    { text: 'Estratégias e processos' },
     { br: true },
-    { text: 'taxa de conversão', highlight: true },
+    { text: 'comerciais que geram' },
     { br: true },
-    { text: 'com estratégias comerciais' },
+    { text: 'resultados exponenciais', highlight: true },
   ] satisfies readonly HeadlinePart[],
-  lead: 'A venda começa no “oi” e só termina no pagamento.',
   speaker: { ...SPEAKER, photo: 'assets/julio-lara.webp' },
 } as const
 
@@ -62,7 +60,7 @@ export const MAOS = {
     'Quantos leads chegaram na sua clínica no mês passado?',
     'Quantos viraram consulta **realizada**, e não só marcada?',
     'Quantos fecharam o protocolo/serviço depois da consulta?',
-    'Por que você perdeu cada um dos outros?',
+    'Você sabe o motivo da perda de cada um dos leads do último mês?',
   ],
   final: 'Quem ainda está\ncom a mão levantada?',
 } as const
@@ -76,17 +74,19 @@ export const QUEM_SOU = {
   name: SPEAKER.name,
   lead: `${SPEAKER.role} · ${SPEAKER.handle}`,
   bio: [
-    '**11 anos de comercial:** fechei o meu primeiro negócio aos 18 e não parei mais.',
+    '**12 anos trabalhando com vendas:** fiz minha primeira venda com 17 anos e não parei mais de fechar negócios.',
     '**De micro a multinacional:** já fechei negócio com empresas de todos os portes.',
     '**Mais de R$ 100 milhões** em vendas geradas, direta e indiretamente.',
-    '**Vendedor e gestor de vendas,** apaixonado por vender.',
+    '**BDR, SDR, closer, gestor de vendas:** um apaixonado pela arte de vender.',
   ],
-  nd: '**Nova Dimensão:** um hub de marketing, vendas e tecnologia. Não uma agência.',
+  // Logo da Nova Dimensão (o mesmo de novadimensaohub.com.br) seguido da frase.
+  ndLogo: { src: 'assets/logo-nd-branco.svg', alt: 'Nova Dimensão', width: 2309, height: 549 },
+  nd: '**Não somos uma agência!** Somos um HUB de marketing, vendas e tecnologia.',
   stats: [
     { value: '8 anos', label: 'de mercado' },
     { value: '+350', label: 'negócios atendidos' },
     { value: '+30', label: 'empresas da saúde' },
-    { value: '30', label: 'pessoas no time' },
+    { value: '+20', label: 'pessoas no time' },
   ],
   clientsLabel: 'Já fechei negócio com',
   // Logos em branco sobre o fundo escuro. `mono`: o arquivo é colorido e recebe filtro para branco.
@@ -98,23 +98,24 @@ export const QUEM_SOU = {
     { name: 'Vetnil', logo: 'assets/Vetnil_idIeOavBCd_0.png', height: 28, mono: false },
     { name: 'Qiagen', logo: 'assets/Qiagen_Logo.svg', height: 56, mono: true },
   ],
+  expertsLabel: 'Sócio de grandes experts',
   experts: [
-    { name: 'Dr. Gustavo Sá', photo: 'assets/gustavo-sa-anfitriao.webp' },
+    { name: 'Dr. Gustavo\nSá', photo: 'assets/gustavo-sa-anfitriao.webp' },
     { name: 'Dr. Rafael\nUltramar', photo: 'assets/rafael-ultramar.jpg' },
-    { name: 'El Professor\nda Oratória', photo: 'assets/el-professor-oratoria.jpg' },
+    { name: 'Daniel\nLara', photo: 'assets/daniel-lara.webp' },
     { name: 'Marcelo\nToledo', photo: 'assets/marcelo-toledo.jpg' },
   ],
 } as const
 
 /* ── 04 · definicao ─────────────────────────────────────── */
 export const DEFINICAO = {
-  title: 'Uma venda não é passar o cartão.',
+  title: 'A venda não acontece no ato de passar\no cartão ou com o Pix feito.',
   cards: [
-    { tag: 'Começa', title: 'Quando o lead manda a primeira mensagem', body: '“Oi, quanto custa a consulta?”' },
+    { tag: 'Começa', title: 'Quando o lead manda a primeira mensagem', body: '“Oi, quero saber mais sobre…”' },
     {
       tag: 'Passa por',
-      title: 'Resposta, qualificação, agendamento, comparecimento, consulta e follow-up',
-      body: 'Cada etapa pode perder o paciente.',
+      title: 'Resposta, follow-up, qualificação, agendamento, no-show, follow-up, comparecimento e consulta realizada',
+      body: 'Em cada etapa você perde potenciais pacientes.',
     },
     { tag: 'Termina', title: 'Quando o paciente paga', body: 'Antes disso, é oportunidade. Não é venda.', focus: true },
   ],
@@ -123,7 +124,7 @@ export const DEFINICAO = {
 /* ── 05–07 · dados ──────────────────────────────────────── */
 export const DADO_WHATSAPP = {
   eyebrow: 'O que os dados dizem · 1',
-  title: 'A venda da clínica acontece no WhatsApp.',
+  title: 'A venda da clínica passa pelo WhatsApp.',
   stats: [
     { value: '87%', text: 'das clínicas agendam consultas pelo WhatsApp' },
     { value: '86%', text: 'confirmam pelo mesmo canal, muitas vezes de forma manual' },
@@ -157,7 +158,7 @@ export const DADO_VELOCIDADE = {
 
 /* ── 08 · crm ───────────────────────────────────────────── */
 export const CRM = {
-  title: 'WhatsApp é canal. Não é CRM.',
+  title: 'WhatsApp não é CRM. É um canal de comunicação.',
   stages: [
     {
       name: 'Novo lead',
@@ -243,9 +244,9 @@ export const PROCESSO = {
     { title: 'Chegada', body: 'Busca, Instagram, anúncio, indicação. **Tema do Dani**', marketing: true },
     { title: 'Primeiro contato', body: 'Quem atende e em quanto tempo' },
     { title: 'Registro', body: 'Caderno, WhatsApp ou CRM?' },
-    { title: 'Agendamento', body: 'O paciente marca?' },
-    { title: 'Consulta', body: 'O paciente aparece?' },
-    { title: 'Fechamento', body: 'Quem fala o preço e como' },
+    { title: 'Agendamento', body: 'O paciente marca? Quais são as informações que o médico precisa saber antes da consulta?' },
+    { title: 'Consulta', body: 'O paciente aparece? Houve o processo de encantamento durante a consulta?' },
+    { title: 'Fechamento', body: 'Quais são as objeções que fizeram o paciente não fechar?' },
   ],
   daniPhoto: 'assets/daniel-lara.webp',
   daniName: 'Daniel Lara',
@@ -304,7 +305,7 @@ export const CONTA_3 = {
     { value: '5%', text: '**45 novos pacientes.** Quatro meses e meio de vendas.' },
   ],
   leads: [
-    'Antes de dizer que o tráfego não funciona, olhe para a sua base.',
+    'Antes de dizer que o tráfego não funciona,\nvocê já olhou a fundo para o seu comercial?',
     'Dados organizados são o ativo mais barato da clínica.',
   ],
 } as const
@@ -359,7 +360,7 @@ export const ANAMNESE = {
   letters: [
     { letter: 'S', title: 'Situação', sub: 'Na anamnese: história atual', text: '“Como está hoje? Já fez algum tratamento para isso?”' },
     { letter: 'P', title: 'Problema', sub: 'Na anamnese: queixa principal', text: '“O que mais te incomoda nisso?”' },
-    { letter: 'I', title: 'Implicação', sub: 'Na anamnese: repercussões', text: '“O que isso já te custou? E se continuar assim?”' },
+    { letter: 'I', title: 'Implicação', sub: 'Na anamnese: repercussões', text: '“O quanto isso está afetando a sua vida? Por que quer resolver agora? Por que não resolveu antes?”' },
     { letter: 'N', title: 'Necessidade', sub: 'Na anamnese: expectativa', text: '“O que seria um bom resultado? Para quando?”' },
   ],
 } as const
@@ -396,7 +397,7 @@ export const NO_SHOW = {
   cards: [
     { title: 'Lembrete', body: 'Um dia antes e no dia da consulta.' },
     { title: 'Sinal', body: 'Se o no-show é alto, ou se você é high ticket.' },
-    { title: 'Dono', body: 'No-show é responsabilidade de quem conduz o comercial.', focus: true },
+    { title: 'Dono', body: 'No-show é responsabilidade de quem agendou a consulta.', focus: true },
   ],
 } as const
 
@@ -436,7 +437,7 @@ export const MODELO = {
       tag: '4 · Pós-venda',
       title: 'Time da clínica',
       role: 'Faz o paciente voltar e indicar',
-      items: ['Pede indicação no fechamento', 'Retorno e manutenção', 'Paciente vira embaixador'],
+      items: ['Pede indicação no fechamento', 'Retorno e manutenção', 'Coleta o pagamento'],
     },
   ],
   daniPhoto: 'assets/daniel-lara.webp',
@@ -471,9 +472,10 @@ export const VOU_PENSAR = {
       '“E o que estava incluído nesse valor?”',
       'Volte para a dor que ele contou na anamnese.',
       'Condição e parcelamento dentro da política comercial. Acima disso, consulta o médico.',
+      'Condicione o desconto a indicações do ICP.',
     ],
   },
-  key: '**A pergunta-chave:** “Claro. Para eu te ajudar a pensar:\no que exatamente você quer pensar?”',
+  key: '**A pergunta-chave:** “Claro. Mas só para eu entender e te ajudar:\nno que exatamente você precisa pensar?”',
 } as const
 
 export const PROVOCACAO = {
@@ -558,20 +560,7 @@ export const MOTIVOS_PERDA = {
   source: 'Prazos sugeridos: ajuste à realidade e ao ciclo de cada tratamento. Nomes e meses são de exemplo.',
 } as const
 
-/* ── 28–31 · gestão ─────────────────────────────────────── */
-export const CURSO_IGUAL = {
-  title: '“Mandei a secretária para um curso,\ne ela voltou igual.”',
-  lead: 'Ela voltou igual porque ninguém criou o processo,\nnem auditou se ele é seguido.\n**Isso é responsabilidade sua.**',
-  cards: [
-    { title: 'Processo escrito', body: 'Etapas, critérios de qualificação e roteiros.' },
-    { title: 'Rotina diária', body: 'As tarefas do dia no CRM: quem responder, quem ligar.' },
-    { title: 'Role play', body: 'Treinar as objeções antes de ouvir do paciente.' },
-    { title: 'Cliente oculto', body: 'Alguém de fora testa o atendimento de verdade.', focus: true },
-  ],
-  partners:
-    '**Não tem tempo para isso?** Conte com parceiros: agência, serviço de implementação comercial e acompanhamento, consultoria ou mentoria. Mas a gestão continua sendo sua.',
-} as const
-
+/* ── 28–30 · gestão ─────────────────────────────────────── */
 export const NUMEROS = {
   eyebrow: 'Gestão · números',
   title: 'Os números que você olha.\nE os que deveria olhar.',
@@ -647,15 +636,15 @@ export const NETWORKING = {
 } as const
 
 export const ENCERRAMENTO = {
-  eyebrow: 'Três coisas para segunda-feira',
-  cards: [
-    { n: '1', title: 'Qualifique antes de falar do protocolo', body: 'A anamnese vem antes da conduta.' },
-    { n: '2', title: 'Descubra o que é o “vou pensar”', body: 'E trate na hora, com a pergunta certa.' },
-    { n: '3', title: 'Nenhum perdido sem motivo', body: 'Cada motivo tem a sua cadência de reativação.' },
-  ],
-  statement: 'A venda começa no “oi”\ne termina no pagamento.\n==O meio é responsabilidade de vocês.==',
-  thanks: `Obrigado · ${SPEAKER.name} · ${SPEAKER.role} · ${SPEAKER.handle}`,
-  logo: LOGO.onDark,
-  speakerPhoto: 'assets/julio-lara.webp',
-  speakerName: SPEAKER.name,
+  intro: 'E médico, entenda:',
+  line: 'Todo mundo é vendedor, inclusive você!',
+  // Frase final em destaque (azul, com o traço da capa na última linha)
+  statement: [
+    { text: 'Portanto, a responsabilidade' },
+    { br: true },
+    { text: 'do seu resultado' },
+    { br: true },
+    { text: 'passa pelas suas mãos.', highlight: true },
+  ] satisfies readonly HeadlinePart[],
+  thanks: 'Obrigado!',
 } as const

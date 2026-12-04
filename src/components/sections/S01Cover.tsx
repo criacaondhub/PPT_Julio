@@ -13,7 +13,7 @@ const enter = (delay: number) => ({
 
 /** 01 · Capa — superfície Escuro */
 export function S01Cover() {
-  const { logo, host, title, lead, speaker } = COVER
+  const { logo, host, title, speaker } = COVER
 
   return (
     <Slide surface="dark" backdrop={<AuroraBackdrop anchor="bottom-right" />}>
@@ -35,10 +35,6 @@ export function S01Cover() {
         underline
         delay={0.35}
       />
-
-      <motion.p className="mt-10 max-w-[1100px] text-lead text-on-dark/70" {...enter(1.5)}>
-        {lead}
-      </motion.p>
 
       <div className="flex-1" />
 

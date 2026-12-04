@@ -1,4 +1,5 @@
 import { Stat } from '@/components/ui/Numbers'
+import { RichText } from '@/components/ui/RichText'
 import { Rise } from '@/components/ui/Rise'
 import { Slide } from '@/components/ui/Slide'
 import { SlideHeader } from '@/components/ui/SlideHeader'
@@ -22,7 +23,9 @@ export function S12Conta3() {
         </div>
 
         <Rise base={1.1} className="mt-16 flex flex-col gap-2 border-l-4 border-accent pl-8 text-lead">
-          <p className="text-text-body">{leads[0]}</p>
+          <p className="text-text-body">
+            <RichText text={leads[0]} />
+          </p>
           <p className="font-semibold text-text">{leads[1]}</p>
         </Rise>
       </div>

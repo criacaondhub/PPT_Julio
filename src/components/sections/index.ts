@@ -26,7 +26,6 @@ import { S24Touchpoint } from './S24Touchpoint'
 import { S25Cadencia } from './S25Cadencia'
 import { S26Roteiro } from './S26Roteiro'
 import { S27MotivosPerda } from './S27MotivosPerda'
-import { S28CursoIgual } from './S28CursoIgual'
 import { S29Numeros } from './S29Numeros'
 import { S30Multiplica } from './S30Multiplica'
 import { S31Automacao } from './S31Automacao'
@@ -62,7 +61,6 @@ export const SLIDES: SlideDef[] = [
   { id: 'cadencia', surface: 'dark', steps: 0, Component: S25Cadencia },
   { id: 'roteiro', surface: 'dark', steps: 0, Component: S26Roteiro },
   { id: 'motivos-perda', surface: 'light', steps: 0, Component: S27MotivosPerda },
-  { id: 'curso-igual', surface: 'light', steps: 0, Component: S28CursoIgual },
   { id: 'numeros', surface: 'light', steps: 0, Component: S29Numeros },
   { id: 'multiplica', surface: 'light', steps: 1, Component: S30Multiplica },
   { id: 'automacao', surface: 'light', steps: 0, Component: S31Automacao },

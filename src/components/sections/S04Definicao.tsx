@@ -7,7 +7,7 @@ import { DEFINICAO } from '@/config/content'
 
 const ICONS = [TbMessageCircle, TbRoute, TbCreditCard]
 
-/** 04 · Uma venda não é passar o cartão — Claro */
+/** 04 · A venda não acontece no ato de passar o cartão — Claro */
 export function S04Definicao() {
   const { title, cards } = DEFINICAO
 
