@@ -7,7 +7,7 @@ export const CONFIG = {
   WHATSAPP_NUMBER: '⚠️ PENDENTE',
   CONTACT_EMAIL: '⚠️ PENDENTE',
   CONTACT_PHONE: '⚠️ PENDENTE',
-  DOMAIN: '⚠️ PENDENTE',
+  DOMAIN: 'https://novadimensaohub.com.br/proposta-julio-plano2027/',
 
   // ⚠️ PREENCHER
   COMPANY_NAME: '⚠️ PREENCHER',
