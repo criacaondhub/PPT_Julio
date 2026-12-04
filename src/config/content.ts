@@ -550,7 +550,7 @@ export const MOTIVOS_PERDA = {
 /* ── 28–31 · gestão ─────────────────────────────────────── */
 export const CURSO_IGUAL = {
   title: '“Mandei a secretária para um curso,\ne ela voltou igual.”',
-  lead: 'Ela voltou igual porque ninguém criou o processo, nem auditou se ele é seguido.\n**Isso é responsabilidade sua.**',
+  lead: 'Ela voltou igual porque ninguém criou o processo,\nnem auditou se ele é seguido.\n**Isso é responsabilidade sua.**',
   cards: [
     { title: 'Processo escrito', body: 'Etapas, critérios de qualificação e roteiros.' },
     { title: 'Rotina diária', body: 'As tarefas do dia no CRM: quem responder, quem ligar.' },
