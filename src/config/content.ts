@@ -88,7 +88,7 @@ export const QUEM_SOU = {
     { value: '8 anos', label: 'de mercado' },
     { value: '+350', label: 'negócios atendidos' },
     { value: '+30', label: 'empresas da saúde' },
-    { value: '~30', label: 'pessoas no time' },
+    { value: '30', label: 'pessoas no time' },
   ],
   clientsLabel: 'Já fechei negócio com',
   clients: ['Grupo Carrefour Brasil', 'Makita', 'Vetnil', 'Qiagen'],
