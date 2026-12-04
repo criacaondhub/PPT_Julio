@@ -74,7 +74,7 @@ export function S08Crm() {
       </Rise>
 
       <Rise base={1.6} className="mt-8">
-        <p className="mb-3 text-label font-semibold text-accent uppercase">{rulesLabel}</p>
+        <p className="mb-3 text-center text-label font-semibold text-accent uppercase">{rulesLabel}</p>
         <div className="flex gap-3 px-4">
           {rules.map((r) => (
             <p key={r} className="flex-1 rounded-[12px] bg-text px-3.5 py-3 text-caption text-on-dark">
