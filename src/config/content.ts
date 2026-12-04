@@ -59,7 +59,7 @@ export const COVER = {
 
 /* ── 02 · maos ──────────────────────────────────────────── */
 export const MAOS = {
-  title: 'Abaixe a mão quando você não souber\na resposta exata.',
+  title: 'Abaixe a mão quando você\nnão souber a resposta exata.',
   questions: [
     'Quantos leads chegaram na sua clínica no mês passado?',
     'Quantos viraram consulta **realizada**, e não só marcada?',
