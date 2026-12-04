@@ -33,24 +33,29 @@ export function S18NoShow() {
     <Slide surface="light">
       <SlideHeader eyebrow={eyebrow} title={title} />
 
-      <Rise base={0.6} className="mt-12">
-        <EqRow row={row1} />
-      </Rise>
-      <Fragment at={1} className="mt-8">
-        <EqRow row={row2} />
-      </Fragment>
+      {/* Bloco de conteúdo centralizado no espaço restante, com ritmo fixo entre conta e cards */}
+      <div className="my-auto flex flex-col gap-16">
+        <div className="flex flex-col gap-10">
+          <Rise base={0.6}>
+            <EqRow row={row1} />
+          </Rise>
+          <Fragment at={1}>
+            <EqRow row={row2} />
+          </Fragment>
+        </div>
 
-      <Fragment at={2} className="mt-auto grid grid-cols-3 gap-grid">
-        {cards.map((c, i) => (
-          <Card key={c.title} variant={'focus' in c ? 'focus' : 'default'} dense className="flex-row items-start gap-5">
-            <IconBadge icon={ICONS[i]} />
-            <div className="flex flex-col gap-2">
-              <CardTitle>{c.title}</CardTitle>
-              <CardBody text={c.body} className="text-body-sm" />
-            </div>
-          </Card>
-        ))}
-      </Fragment>
+        <Fragment at={2} className="grid grid-cols-3 gap-grid">
+          {cards.map((c, i) => (
+            <Card key={c.title} variant={'focus' in c ? 'focus' : 'default'} dense className="flex-row items-start gap-5">
+              <IconBadge icon={ICONS[i]} />
+              <div className="flex flex-col gap-2">
+                <CardTitle>{c.title}</CardTitle>
+                <CardBody text={c.body} className="text-body-sm" />
+              </div>
+            </Card>
+          ))}
+        </Fragment>
+      </div>
     </Slide>
   )
 }

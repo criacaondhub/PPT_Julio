@@ -21,7 +21,7 @@ export function StatsSlide({ surface, backdrop, data }: StatsSlideProps) {
   return (
     <Slide surface={surface} backdrop={backdrop}>
       <SlideHeader eyebrow={data.eyebrow} title={data.title} />
-      <div className="my-auto flex gap-16">
+      <div className="my-auto flex gap-grid">
         {data.stats.map((s, i) => (
           <Stat key={s.value + s.text} value={s.value} text={s.text} d={i} />
         ))}

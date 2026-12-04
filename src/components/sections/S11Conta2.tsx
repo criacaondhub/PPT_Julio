@@ -11,30 +11,29 @@ export function S11Conta2() {
 
   return (
     <Slide surface="accent">
-      <div className="flex-1" />
-      <Rise base={0.1}>
-        <Eyebrow>{eyebrow}</Eyebrow>
-      </Rise>
+      <div className="my-auto">
+        <Rise base={0.1}>
+          <Eyebrow>{eyebrow}</Eyebrow>
+        </Rise>
 
-      <div className="mt-8 flex flex-col gap-2">
-        {lines.map((l, i) => (
-          <Rise key={l.value} d={i * 2} base={0.3}>
-            <p className="flex items-baseline gap-2 font-semibold text-on-dark">
-              <span className="text-display">
+        {/* Dois números lado a lado, cada um com o seu rótulo embaixo, separados por uma divisória */}
+        <div className="mt-12 flex divide-x divide-on-dark/25">
+          {lines.map((l, i) => (
+            <Rise key={l.value} d={i * 2} base={0.3} className={i === 0 ? 'pr-20' : 'pl-20'}>
+              <p className="text-display font-semibold whitespace-nowrap text-on-dark">
                 <CountUp value={l.value} delay={0.4 + i * 0.3} duration={1.6} />
-              </span>
-              <span className="text-h2 text-on-dark/85">{l.text}</span>
-            </p>
-          </Rise>
-        ))}
-      </div>
+              </p>
+              <p className="mt-4 text-h2-sm font-semibold text-on-dark/85">{l.text.trim()}</p>
+            </Rise>
+          ))}
+        </div>
 
-      <Rise base={1.3} className="mt-12 max-w-[1240px] border-l-4 border-on-dark/40 pl-8 text-lead text-on-dark/85">
-        <p>
-          <RichText text={lead} />
-        </p>
-      </Rise>
-      <div className="flex-1" />
+        <Rise base={1.3} className="mt-20 max-w-[1240px] border-l-4 border-on-dark/40 pl-8 text-lead text-on-dark/85">
+          <p>
+            <RichText text={lead} />
+          </p>
+        </Rise>
+      </div>
     </Slide>
   )
 }

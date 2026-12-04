@@ -23,10 +23,11 @@ const SEAL_RADIUS = 78
 const SEAL_CIRCLE = `M100,100 m-${SEAL_RADIUS},0 a${SEAL_RADIUS},${SEAL_RADIUS} 0 1,1 ${SEAL_RADIUS * 2},0 a${SEAL_RADIUS},${SEAL_RADIUS} 0 1,1 -${SEAL_RADIUS * 2},0`
 
 /**
- * Selo em contorno, sem preenchimento: texto circular girando, anel tracejado
+ * Selo "Pode tirar foto" — canto superior direito do container.
+ * Em contorno, sem preenchimento: texto circular girando, anel tracejado
  * girando no sentido contrário e "flash" periódico da câmera.
  */
-function PhotoSealOutline() {
+export function PhotoSeal() {
   const surface = useSurface()
   const pathId = `seal-${useId().replace(/:/g, '')}`
   const onLight = surface === 'light'
@@ -94,31 +95,6 @@ function PhotoSealOutline() {
         >
           <TbCamera className="size-14" />
         </motion.span>
-      </span>
-    </motion.div>
-  )
-}
-
-/** Selo "Pode tirar foto" — canto superior direito do container. */
-export function PhotoSeal({ variant = 'filled' }: { variant?: 'filled' | 'outline' }) {
-  if (variant === 'outline') return <PhotoSealOutline />
-  return (
-    <motion.div
-      className="absolute top-16 right-0 grid size-[200px] place-items-center overflow-hidden rounded-pill border-4 border-dashed border-on-dark/60 bg-(image:--gradient-accent) text-on-dark shadow-btn-accent"
-      initial={{ opacity: 0, scale: 0.6, rotate: -24 }}
-      animate={{ opacity: 1, scale: 1, rotate: -8 }}
-      transition={{ duration: 0.7, ease: EASE, delay: 0.6 }}
-      role="img"
-      aria-label="Pode tirar foto deste slide"
-    >
-      <span className="absolute inset-y-0 w-[40%] animate-shine bg-(image:--gradient-shine)" aria-hidden />
-      <span className="relative flex flex-col items-center gap-2 text-center">
-        <TbCamera className="size-16" aria-hidden />
-        <span className="font-mono text-tag leading-tight font-semibold tracking-[0.08em] uppercase">
-          Pode
-          <br />
-          tirar foto
-        </span>
       </span>
     </motion.div>
   )

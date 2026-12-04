@@ -94,7 +94,7 @@ export const QUEM_SOU = {
   clients: ['Grupo Carrefour Brasil', 'Makita', 'Vetnil', 'Qiagen'],
   experts: [
     { name: 'Dr. Gustavo\nSá', photo: 'assets/gustavo-sa-anfitriao.webp' },
-    { name: 'Dr. Rafael\nUltramar', initials: 'RU' }, // ⚠️ foto pendente
+    { name: 'Dr. Rafael\nUltramar', photo: 'assets/rafael-ultramar.jpg' },
     { name: 'El Professor\nda Oratória', photo: 'assets/el-professor-oratoria.jpg' },
     { name: 'Marcelo\nToledo', photo: 'assets/marcelo-toledo.jpg' },
   ],
@@ -326,7 +326,7 @@ export const DUAS_ETAPAS = {
 /* ── 14 · tirar-pedido ──────────────────────────────────── */
 export const TIRAR_PEDIDO = {
   eyebrow: 'O erro mais comum',
-  line1: 'Secretária sem treinamento não vende.',
+  line1: 'Secretária sem treinamento\nnão vende.',
   line2: 'Tira pedido.',
   lead: 'Ela agenda quem já queria comprar, quem já tinha dinheiro e quem respondeu na hora.\nTodo o resto fica parado no WhatsApp.',
 } as const

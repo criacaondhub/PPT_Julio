@@ -11,7 +11,7 @@ export function S17Ficha() {
 
   return (
     <Slide surface="dark" backdrop={<AuroraBackdrop anchor="bottom-left" />}>
-      <PhotoSeal variant="outline" />
+      <PhotoSeal />
       <SlideHeader title={title} lead={lead} narrow />
       <div className="mt-heading">
         <LetterCards letters={letters} compact />

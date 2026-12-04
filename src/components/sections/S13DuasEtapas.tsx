@@ -28,21 +28,23 @@ export function S13DuasEtapas() {
                 </Rise>
               )}
               <Rise d={i} base={0.5} className="flex">
-                <Card variant={focus ? 'focus' : 'default'} className="relative flex-1 gap-6 overflow-hidden">
-                  {/* Número da etapa em marca d'água */}
-                  <span
-                    className={cn(
-                      'pointer-events-none absolute right-6 -bottom-12 text-[220px] leading-none font-semibold',
-                      focus ? 'text-accent/10' : 'text-text/5',
-                    )}
-                    aria-hidden
-                  >
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  <Tag variant={focus ? 'accent' : 'calm'}>{c.tag}</Tag>
+                <Card variant={focus ? 'focus' : 'default'} className="flex-1 gap-6">
+                  {/* Número da etapa ao lado da pílula */}
+                  <div className="flex items-center gap-4">
+                    <span
+                      className={cn(
+                        'grid size-12 shrink-0 place-items-center rounded-pill border-2 font-mono text-tag font-semibold tabular-nums',
+                        focus ? 'border-accent text-accent' : 'border-text/15 text-text-body',
+                      )}
+                      aria-hidden
+                    >
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                    <Tag variant={focus ? 'accent' : 'calm'}>{c.tag}</Tag>
+                  </div>
                   <h3 className="text-h2-sm text-text">{c.title}</h3>
                   <CardBody text={c.body} />
-                  <p className="mt-auto border-t border-border pt-5 pr-40 text-body text-text-body">
+                  <p className="mt-auto border-t border-border pt-5 text-body text-text-body">
                     <RichText text={c.owner} />
                   </p>
                 </Card>

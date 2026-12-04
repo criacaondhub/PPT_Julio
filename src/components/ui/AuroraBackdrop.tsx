@@ -14,8 +14,22 @@ const ANCHOR: Record<GlowAnchor, { glow: string; mask: string }> = {
  * Fundo decorativo dos slides escuros: grade técnica de 120px
  * (alinhada ao palco e ao container) + brilho azul do accent, em deriva lenta.
  */
-export function AuroraBackdrop({ anchor = 'bottom-right', className }: { anchor?: GlowAnchor; className?: string }) {
+export function AuroraBackdrop({
+  anchor = 'bottom-right',
+  grid = 'soft',
+  className,
+}: {
+  anchor?: GlowAnchor
+  /** strong = malha quadriculada bem visível em todo o slide */
+  grid?: 'soft' | 'strong'
+  className?: string
+}) {
   const a = ANCHOR[anchor]
+  const gridAlpha = grid === 'strong' ? 13 : 9
+  const gridMask =
+    grid === 'strong'
+      ? `radial-gradient(ellipse 95% 95% at ${a.mask}, #000 30%, transparent 100%)`
+      : `radial-gradient(ellipse 60% 85% at ${a.mask}, #000 0%, transparent 80%)`
   return (
     <div className={cn('pointer-events-none absolute inset-0 overflow-hidden', className)} aria-hidden>
       {/* Grade */}
@@ -23,11 +37,11 @@ export function AuroraBackdrop({ anchor = 'bottom-right', className }: { anchor?
         className="absolute inset-0"
         style={{
           backgroundImage:
-            'linear-gradient(to right, color-mix(in oklab, var(--color-on-dark) 9%, transparent) 1px, transparent 1px),' +
-            'linear-gradient(to bottom, color-mix(in oklab, var(--color-on-dark) 9%, transparent) 1px, transparent 1px)',
+            `linear-gradient(to right, color-mix(in oklab, var(--color-on-dark) ${gridAlpha}%, transparent) 1px, transparent 1px),` +
+            `linear-gradient(to bottom, color-mix(in oklab, var(--color-on-dark) ${gridAlpha}%, transparent) 1px, transparent 1px)`,
           backgroundSize: '120px 120px',
-          maskImage: `radial-gradient(ellipse 60% 85% at ${a.mask}, #000 0%, transparent 80%)`,
-          WebkitMaskImage: `radial-gradient(ellipse 60% 85% at ${a.mask}, #000 0%, transparent 80%)`,
+          maskImage: gridMask,
+          WebkitMaskImage: gridMask,
         }}
       />
 

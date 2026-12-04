@@ -125,7 +125,7 @@ Uso no Tailwind: `bg-(image:--gradient-accent)`.
 | Balão pêssego (`.bubble`, `.msg.out`, `.partners`, `.lost`) | Fundo `accent-soft`, texto `text` |
 | Balão recebido (`.msg.in`) | Fundo `surface` |
 | Ícones de canal (slide 25) | WhatsApp: `yes` · Ligação: `accent-on-dark` · E-mail: `on-dark/70` |
-| Selo laranja "Pode tirar foto" | Fundo `gradient-accent`, borda tracejada 4px `on-dark/60`, texto `on-dark`, `shadow-btn-accent`, girado −8° |
+| Selo laranja "Pode tirar foto" | **Em contorno, sem preenchimento** (definido pelo usuário em 2026-12-04): anel fino, texto "PODE TIRAR FOTO •" em JetBrains Mono girando em círculo (16s), anel tracejado girando no sentido contrário (24s) e câmera com "flash" a cada ~3s. Cor `accent-on-dark` em slide escuro, `accent` em slide claro |
 | Laço laranja "Indicação" (slide 20) | Traço `accent` contínuo; laço "Reativação" tracejado em `text` |
 
 ---
@@ -211,7 +211,7 @@ Mantém o espaçamento entre letras e a altura de linha do site, ampliados para 
 |---|---|---|
 | Contador `n / 33` | Inferior direito, 32px das bordas | `font-mono`, `text-tag`, `text-muted` (escuro: `on-dark/50`) |
 | Fonte de dados | Absoluta, `bottom-source`, alinhada à esquerda do container | `text-caption`, `text-muted` (escuro: `on-dark/50`) |
-| Selo "Pode tirar foto" | Superior direito, 64px do topo, alinhado à direita do container | Círculo de 200px — ver mapeamento na seção 1 |
+| Selo "Pode tirar foto" | Superior direito, 64px do topo, alinhado à direita do container | Círculo de 200px em contorno animado — ver mapeamento na seção 1 |
 
 ---
 
@@ -230,10 +230,11 @@ Todas em `public/assets/`. Caminho no código sem barra inicial: `src="assets/ar
 | `daniel-lara.webp` | 560×800 | site | 9 `processo` e 20 `modelo`, junto a "Tema do Dani" (opcional) | Avatar |
 | `el-professor-oratoria.jpg` | 256×256 | arquivo da palestra | 3 `quem-sou` | Avatar |
 | `marcelo-toledo.jpg` | 256×256 | arquivo da palestra | 3 `quem-sou` | Avatar |
+| `rafael-ultramar.jpg` | 150×150 | enviada pelo usuário | 3 `quem-sou` | Avatar |
 | `logo-plano2027-branco.webp` | 1000×429, fundo transparente | site | 1 `cover` e 33 `encerramento` | Logo |
 | `logo-plano2027-azul.webp` | 1000×429, fundo transparente | site | Slides claros, se usado como marca de rodapé (opcional) | Logo |
 
-**Pendente:** foto do Dr. Rafael Ultramar. Até chegar, slide 3 usa avatar de iniciais "RU": círculo com fundo `gradient-accent`, texto `on-dark` Inter 600.
+Fallback de avatar sem foto: círculo com fundo `gradient-accent` e iniciais em `on-dark` Inter 600 (não usado no momento — todas as fotos chegaram).
 
 ### Posicionamento e tratamento
 

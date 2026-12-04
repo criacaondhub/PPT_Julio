@@ -15,15 +15,19 @@ export function S15Criterios() {
     <Slide surface="light">
       <SlideHeader eyebrow={eyebrow} title={title} />
 
-      <div className="mt-heading grid grid-cols-3 gap-grid">
+      <div className="mt-8 grid grid-cols-3 gap-grid">
         {cards.map((c, i) => (
-          <Rise key={c.title} d={Math.floor(i / 2)} base={0.6} className="flex">
-            <Card dense className="flex-1 flex-row items-start gap-5">
-              <IconBadge icon={ICONS[i]} />
-              <div className="flex flex-col gap-2">
-                <CardTitle>{c.title}</CardTitle>
-                <CardBody text={c.body} className="text-body-sm" />
+          <Rise key={c.title} d={i % 3} base={0.6 + Math.floor(i / 3) * 0.3} className="flex">
+            <Card dense className="flex-1 gap-4">
+              <div className="flex items-center justify-between">
+                <IconBadge icon={ICONS[i]} className="size-14" />
+                <span className="font-mono text-tag font-semibold text-text-muted tabular-nums">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
               </div>
+              {/* Títulos reservam duas linhas: os textos de apoio ficam alinhados na mesma altura */}
+              <CardTitle className="min-h-[2.4em]">{c.title}</CardTitle>
+              <CardBody text={c.body} className="text-body-sm" />
             </Card>
           </Rise>
         ))}

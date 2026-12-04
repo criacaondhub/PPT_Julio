@@ -78,12 +78,7 @@ export function S03QuemSou() {
         <div className="flex items-center gap-9">
           {experts.map((e) => (
             <div key={e.name} className="flex items-center gap-4">
-              <Avatar
-                src={'photo' in e ? e.photo : undefined}
-                initials={'initials' in e ? e.initials : undefined}
-                alt={e.name.replace('\n', ' ')}
-                size={64}
-              />
+              <Avatar src={e.photo} alt={e.name.replace('\n', ' ')} size={64} />
               <p className="text-body-sm leading-tight text-on-dark">
                 <RichText text={e.name} />
               </p>

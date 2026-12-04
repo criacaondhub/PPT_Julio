@@ -139,6 +139,11 @@
     text-wrap: balance;
   }
 
+  /* Evita viúvas (palavra sozinha na última linha) em todo parágrafo */
+  p, li {
+    text-wrap: pretty;
+  }
+
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
       animation-iteration-count: 1 !important;

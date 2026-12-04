@@ -14,10 +14,10 @@ export function S33Encerramento() {
 
   return (
     <Slide surface="dark" backdrop={<AuroraBackdrop anchor="bottom-right" />}>
+      {/* Topo: as três coisas */}
       <Rise base={0.1}>
         <Eyebrow>{eyebrow}</Eyebrow>
       </Rise>
-
       <div className="mt-8 grid grid-cols-3 gap-grid">
         {cards.map((c, i) => (
           <Rise key={c.n} d={i} base={0.3} className="flex">
@@ -30,18 +30,20 @@ export function S33Encerramento() {
         ))}
       </div>
 
-      <div className="flex-1" />
+      {/* Meio: a frase final, centralizada entre os cards e o rodapé */}
+      <div className="my-auto py-10">
+        <RevealHeadline
+          as="p"
+          parts={toParts(statement)}
+          className="text-h2 font-semibold text-on-dark"
+          highlightClassName="text-accent-on-dark"
+          delay={1}
+          gap={0.05}
+        />
+      </div>
 
-      <RevealHeadline
-        as="p"
-        parts={toParts(statement)}
-        className="text-h2 font-semibold text-on-dark"
-        highlightClassName="text-accent-on-dark"
-        delay={1}
-        gap={0.05}
-      />
-
-      <Rise base={2.2} className="mt-12 flex items-center gap-6 border-t border-on-dark/15 pt-8">
+      {/* Rodapé: assinatura */}
+      <Rise base={2.2} className="flex items-center gap-6 border-t border-on-dark/15 pt-8">
         <Avatar src={speakerPhoto} alt="Júlio Lara" size={64} />
         <p className="text-body-sm text-on-dark/70">{thanks}</p>
         <img src={logo.src} alt={logo.alt} className="ml-auto h-[72px] w-auto" />

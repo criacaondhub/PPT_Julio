@@ -46,20 +46,24 @@ export function S23Provocacao() {
   return (
     <Slide surface="dark" backdrop={<AuroraBackdrop anchor="top-right" />}>
       <NotificationStack />
-      <div className="flex-1" />
-      <Rise base={0.1}>
-        <Eyebrow>{eyebrow}</Eyebrow>
-      </Rise>
-      <RevealHeadline parts={toParts(first)} className="mt-8 text-h1 text-on-dark" delay={0.2} />
-      <Fragment at={1} className="mt-8">
-        <p className="text-h1 font-semibold text-accent-on-dark">{second}</p>
-      </Fragment>
-      <div className="flex-1" />
-      <Fragment at={2} className="text-lead text-on-dark/70">
-        <p>
-          <RichText text={lead} />
-        </p>
-      </Fragment>
+      {/* Bloco único centralizado: pergunta, resposta e conclusão com ritmo fixo */}
+      <div className="my-auto max-w-[1040px]">
+        <Rise base={0.1}>
+          <Eyebrow>{eyebrow}</Eyebrow>
+        </Rise>
+        <RevealHeadline parts={toParts(first)} className="mt-8 text-h1 text-on-dark" delay={0.2} />
+        <Fragment at={1} className="mt-10">
+          <p className="text-h1 font-semibold text-accent-on-dark">{second}</p>
+        </Fragment>
+        {/* Uma frase por parágrafo: assim o balanceamento de linhas age em cada uma */}
+        <Fragment at={2} className="mt-14 border-l-4 border-accent-on-dark/50 pl-8 text-lead text-on-dark/70">
+          {lead.split('\n').map((sentence) => (
+            <p key={sentence} className="text-balance">
+              <RichText text={sentence} />
+            </p>
+          ))}
+        </Fragment>
+      </div>
     </Slide>
   )
 }

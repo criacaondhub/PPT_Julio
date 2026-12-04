@@ -116,7 +116,7 @@ export function Stat({ value, text, d = 0, bar = true }: StatProps) {
         <CountUp value={value} delay={delay} />
       </p>
       <PercentBar pct={pct} delay={delay} />
-      <p className={cn('text-body', t.body)}>
+      <p className={cn('text-body text-balance', t.body)}>
         <RichText text={text} />
       </p>
     </Rise>
