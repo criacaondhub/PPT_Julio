@@ -30,7 +30,7 @@ function NotificationStack() {
           </span>
           <span className="flex flex-col">
             <span className="text-body-sm font-semibold text-on-dark">{label}</span>
-            <span className="text-caption text-on-dark/50">{notificationText}</span>
+            <span className="text-caption text-on-dark/60">{notificationText}</span>
           </span>
           <span className="ml-auto size-3 rounded-pill bg-yes" />
         </motion.div>

@@ -11,7 +11,7 @@ import { cn } from '@/lib/utils'
 
 /** 09 · Onde o seu paciente está parando? — Claro · container largo · 3 cliques */
 export function S09Processo() {
-  const { eyebrow, title, flow, daniPhoto, leakLabel, leaks, source } = PROCESSO
+  const { eyebrow, title, flow, daniPhoto, daniName, leakLabel, leaks, source } = PROCESSO
 
   return (
     <Slide surface="light" wide>
@@ -40,7 +40,7 @@ export function S09Processo() {
                   <p className="text-body-sm text-text-body">
                     <RichText text={step.body} />
                   </p>
-                  {marketing && <Avatar src={daniPhoto} alt="Daniel Lara" size={48} className="mt-auto" />}
+                  {marketing && <Avatar src={daniPhoto} alt={daniName} size={48} className="mt-auto" />}
                 </div>
               </Rise>
             </div>

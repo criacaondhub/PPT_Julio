@@ -28,7 +28,7 @@ export function S02Maos() {
                 <div
                   className={cn(
                     'flex items-baseline gap-8 transition-opacity duration-500',
-                    step > at ? 'opacity-35' : 'opacity-100',
+                    step > at ? 'opacity-50' : 'opacity-100', // 50%: números passados ainda com 3:1
                   )}
                 >
                   <span className="w-16 shrink-0 font-mono text-h3 font-semibold text-accent-on-dark tabular-nums">

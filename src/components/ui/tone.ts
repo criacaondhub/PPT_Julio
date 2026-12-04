@@ -39,7 +39,7 @@ export const TONE = {
   accent: {
     title: 'text-on-dark',
     body: 'text-on-dark/85',
-    muted: 'text-on-dark/60',
+    muted: 'text-on-dark/70', // /60 dava 4,3:1 sobre o azul; /70 dá 5,2:1
     accent: 'text-on-dark',
     bold: 'text-on-dark',
     border: 'border-on-dark/25',

@@ -1,16 +1,12 @@
 import type { HeadlinePart } from '@/lib/headline'
 
+/*
+ * Endereço publicado (ver docker-compose.yml). A apresentação não tem formulário, WhatsApp
+ * nem contato, então os campos do modelo de landing page (FORM_ENDPOINT, WHATSAPP_URL,
+ * CONTACT_*) não se aplicam e foram removidos na revisão do Agente 3.
+ */
 export const CONFIG = {
-  // ⚠️ PENDENTE — preencher antes do deploy
-  FORM_ENDPOINT: '⚠️ PENDENTE',
-  WHATSAPP_URL: '⚠️ PENDENTE',
-  WHATSAPP_NUMBER: '⚠️ PENDENTE',
-  CONTACT_EMAIL: '⚠️ PENDENTE',
-  CONTACT_PHONE: '⚠️ PENDENTE',
   DOMAIN: 'https://novadimensaohub.com.br/proposta-julio-plano2027/',
-
-  // ⚠️ PREENCHER
-  COMPANY_NAME: '⚠️ PREENCHER',
 } as const
 
 /*
@@ -22,6 +18,8 @@ export { NOTES, SLIDE_IDS, type SlideId } from './notes'
 
 export const DECK = {
   title: 'Como aumentar sua taxa de conversão — Plano 2027',
+  /** Dica de atalhos que aparece ao abrir e some sozinha */
+  hint: '← → navegar · F tela cheia · N notas',
 } as const
 
 /** Selo dos slides que a plateia pode fotografar (17, 19, 25, 26, 27). */
@@ -250,6 +248,7 @@ export const PROCESSO = {
     { title: 'Fechamento', body: 'Quem fala o preço e como' },
   ],
   daniPhoto: 'assets/daniel-lara.webp',
+  daniName: 'Daniel Lara',
   leakLabel: 'Onde o dinheiro vaza',
   leaks: [
     { title: 'O contato fica esquecido', body: 'Sem retorno depois da primeira conversa.' },
@@ -441,6 +440,10 @@ export const MODELO = {
     },
   ],
   daniPhoto: 'assets/daniel-lara.webp',
+  daniName: 'Daniel Lara',
+  /** Descrição do diagrama dos laços para leitores de tela */
+  loopsLabel:
+    'Dois laços de retorno: a reativação leva os perdidos da venda de volta para a pré-venda; a indicação leva o paciente que fechou de volta para a demanda',
   loopReativacao: '**5 · Reativação:** os perdidos voltam com a cadência de cada motivo',
   loopIndicacao: '**Indicação:** quem fechou indica, e a demanda volta qualificada',
 } as const
@@ -654,4 +657,5 @@ export const ENCERRAMENTO = {
   thanks: `Obrigado · ${SPEAKER.name} · ${SPEAKER.role} · ${SPEAKER.handle}`,
   logo: LOGO.onDark,
   speakerPhoto: 'assets/julio-lara.webp',
+  speakerName: SPEAKER.name,
 } as const

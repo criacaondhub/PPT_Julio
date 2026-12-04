@@ -23,7 +23,7 @@ const AT_INDICACAO = 6
 /** 20 · A venda da clínica, de ponta a ponta — Claro · container largo · 6 cliques */
 export function S20Modelo() {
   const { step } = useDeck()
-  const { eyebrow, title, cards, daniPhoto, loopReativacao, loopIndicacao } = MODELO
+  const { eyebrow, title, cards, daniPhoto, daniName, loopsLabel, loopReativacao, loopIndicacao } = MODELO
 
   // Laço desenhado (pathLength 0 → 1) quando o clique dele chega; seta aparece no fim do traço.
   // A opacidade esconde a ponta arredondada, que apareceria como um ponto mesmo com comprimento zero.
@@ -59,7 +59,7 @@ export function S20Modelo() {
                     <Tag variant={focus ? 'accent' : 'calm'}>{c.tag}</Tag>
                     <CardTitle className="mt-1">{c.title}</CardTitle>
                     <p className="flex items-center gap-3 text-body-sm font-semibold text-accent">
-                      {'dani' in c && <Avatar src={daniPhoto} alt="Daniel Lara" size={40} />}
+                      {'dani' in c && <Avatar src={daniPhoto} alt={daniName} size={40} />}
                       {c.role}
                     </p>
                     <IconList items={c.items} icon={TbPointFilled} className="mt-2 gap-2 [&_li]:text-body-sm" />
@@ -77,7 +77,8 @@ export function S20Modelo() {
             height="190"
             viewBox="0 0 1664 190"
             className="absolute inset-0"
-            aria-label="Dois laços de retorno: a reativação leva os perdidos da venda de volta para a pré-venda; a indicação leva o paciente que fechou de volta para a demanda"
+            role="img"
+            aria-label={loopsLabel}
           >
             <motion.path
               d="M1046 4 V44 H618 V20"

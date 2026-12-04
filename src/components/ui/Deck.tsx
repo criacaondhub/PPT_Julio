@@ -25,6 +25,13 @@ function indexFromHash(total: number) {
 
 const pad = (n: number) => String(n).padStart(2, '0')
 
+/** Texto discreto (contador, dica) com 4,5:1 em cada superfície (WCAG AA) */
+const QUIET_TEXT: Record<Surface, string> = {
+  light: 'text-text-muted',
+  dark: 'text-on-dark/50',
+  accent: 'text-on-dark/70',
+}
+
 export function Deck({ slides }: { slides: SlideDef[] }) {
   const total = slides.length
   const [pos, setPos] = useState(() => {
@@ -187,7 +194,7 @@ export function Deck({ slides }: { slides: SlideDef[] }) {
         <p
           className={cn(
             'absolute right-8 bottom-8 font-mono text-tag font-semibold tabular-nums',
-            onDark ? 'text-on-dark/50' : 'text-text-muted',
+            QUIET_TEXT[current.surface],
           )}
           aria-live="polite"
         >
@@ -195,14 +202,15 @@ export function Deck({ slides }: { slides: SlideDef[] }) {
         </p>
       </Stage>
 
-      {/* Dica de atalhos (fora do palco, some sozinha) */}
+      {/* Dica de atalhos (fora do palco, some sozinha; cor acompanha o slide em que a apresentação abriu) */}
       <p
         className={cn(
-          'pointer-events-none fixed bottom-3 left-4 text-[13px] text-on-dark/40 transition-opacity duration-1000',
+          'pointer-events-none fixed bottom-3 left-4 text-[13px] transition-opacity duration-1000',
+          onDark ? 'text-on-dark/70' : 'text-text-muted',
           hintVisible ? 'opacity-100' : 'opacity-0',
         )}
       >
-        ← → navegar · F tela cheia · N notas
+        {DECK.hint}
       </p>
 
       {/* Notas do apresentador */}

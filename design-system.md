@@ -61,7 +61,7 @@ Valores idênticos aos do site. Nomes de token iguais aos do site (classes Tailw
 | `surface-dark` | `#1A1A1A` | Cards em slide escuro |
 | `text` | `#0A0A0A` | Texto principal em slide claro **e** fundo dos slides escuros |
 | `text-body` | `#0A0A0A` a 65% (`#0A0A0AA6`) | Texto corrido em slide claro |
-| `text-muted` | `#0A0A0A` a 45% (`#0A0A0A73`) | Legendas, fontes de dados, metadados |
+| `text-muted` | `#0A0A0A` a 60% (`#0A0A0A99`) | Legendas, fontes de dados, metadados. Era 45% (o valor do site), mas dava 3,1:1; subiu para 60% na revisão do Agente 3 para passar no WCAG AA (4,5:1) também em projetor |
 | `border` | `#0A0A0A` a 9% (`#0A0A0A17`) | Bordas e divisórias em slide claro |
 | `on-dark` | `#FFFFFF` | Texto principal em slide escuro e acento |
 
@@ -209,7 +209,7 @@ Mantém o espaçamento entre letras e a altura de linha do site, ampliados para 
 
 | Elemento | Posição | Estilo |
 |---|---|---|
-| Contador `n / 33` | Inferior direito, 32px das bordas | `font-mono`, `text-tag`, `text-muted` (escuro: `on-dark/50`) |
+| Contador `n / 33` | Inferior direito, 32px das bordas | `font-mono`, `text-tag`, `text-muted` (escuro: `on-dark/50`; azul: `on-dark/70`) |
 | Fonte de dados | Absoluta, `bottom-source`, alinhada à esquerda do container | `text-caption`, `text-muted` (escuro: `on-dark/50`) |
 | Selo "Pode tirar foto" | Superior direito, 64px do topo, alinhado à direita do container | Círculo de 200px em contorno animado — ver mapeamento na seção 1 |
 
