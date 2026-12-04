@@ -274,6 +274,7 @@ Fallback de avatar sem foto: círculo com fundo `gradient-accent` e iniciais em 
 | `shadow-card` | `inset 0 1px #FFFFFFE6, 0 0 0 1px #0A0A0A14, 0 14px 30px -14px #00000059` | Cards em slide claro |
 | `shadow-card-dark` | `inset 0 1px #FFFFFF24, 0 14px 30px -14px #00000099` | Cards em slide escuro |
 | `shadow-glow-accent` | `0 0 0 1px #1E3FA88C, 0 0 28px 2px #1E3FA847, 0 28px 60px -22px #1E3FA88C` | Card em destaque (a opção certa) |
+| `shadow-glow-no` | `0 0 0 1px #B91C1C33, 0 0 32px 4px #B91C1C1A, 0 24px 48px -24px #B91C1C40` | Brilho vermelho bem leve: o lado "errado" de uma comparação (slide 29, definido pelo usuário) |
 | `shadow-btn-accent` | `inset 0 1px #FFFFFF59, 0 0 0 1px #1E3FA880, 0 0 22px 2px #3A5BD073, 0 16px 30px -10px #1E3FA8BF` | Pílulas e selos em `gradient-accent` |
 | `shadow-btn-cta` | `inset 0 1px #FFFFFF52, inset 0 -2px #0000001F, 0 0 0 1px #15803DB3, 0 0 24px 2px #22A05559, 0 20px 40px -14px #15803DD9` | Elementos em `gradient-cta` |
 | `shadow-hairline` | `inset 0 0 0 1px #0A0A0A14` | Contorno fino sem borda |

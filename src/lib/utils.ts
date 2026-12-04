@@ -12,7 +12,7 @@ const twMerge = extendTailwindMerge({
       spacing: ['stage-x', 'stage-x-wide', 'stage-y', 'heading', 'grid', 'grid-dense', 'card', 'card-dense', 'source'],
       radius: ['card', 'card-inner', 'pill'],
       container: ['stage', 'stage-wide'],
-      shadow: ['card', 'card-dark', 'glow-accent', 'btn-accent', 'btn-cta', 'hairline'],
+      shadow: ['card', 'card-dark', 'glow-accent', 'glow-no', 'btn-accent', 'btn-cta', 'hairline'],
       ease: ['premium'],
     },
   },

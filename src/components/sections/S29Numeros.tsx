@@ -15,7 +15,8 @@ export function S29Numeros() {
 
       <div className="mt-heading grid grid-cols-[1fr_1.35fr] items-start gap-grid">
         <Rise base={0.6} className="flex">
-          <Card className="flex-1 gap-6">
+          {/* Brilho vermelho bem leve: o lado "errado" da comparação */}
+          <Card className="flex-1 gap-6 border-no/25 shadow-glow-no">
             <Tag variant="calm">{left.tag}</Tag>
             <IconList items={left.items} icon={TbCircle} iconClassName="text-text-muted" />
           </Card>

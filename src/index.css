@@ -100,6 +100,7 @@
   --shadow-card: inset 0 1px #ffffffe6, 0 0 0 1px #0a0a0a14, 0 14px 30px -14px #00000059;
   --shadow-card-dark: inset 0 1px #ffffff24, 0 14px 30px -14px #00000099;
   --shadow-glow-accent: 0 0 0 1px #1e3fa88c, 0 0 28px 2px #1e3fa847, 0 28px 60px -22px #1e3fa88c;
+  --shadow-glow-no: 0 0 0 1px #b91c1c33, 0 0 32px 4px #b91c1c1a, 0 24px 48px -24px #b91c1c40;
   --shadow-btn-accent: inset 0 1px #ffffff59, 0 0 0 1px #1e3fa880, 0 0 22px 2px #3a5bd073, 0 16px 30px -10px #1e3fa8bf;
   --shadow-btn-cta: inset 0 1px #ffffff52, inset 0 -2px #0000001f, 0 0 0 1px #15803db3, 0 0 24px 2px #22a05559, 0 20px 40px -14px #15803dd9;
   --shadow-hairline: inset 0 0 0 1px #0a0a0a14;
