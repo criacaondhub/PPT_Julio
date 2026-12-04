@@ -326,7 +326,7 @@ export const DUAS_ETAPAS = {
 /* ── 14 · tirar-pedido ──────────────────────────────────── */
 export const TIRAR_PEDIDO = {
   eyebrow: 'O erro mais comum',
-  line1: 'Secretária sem treinamento\nnão vende.',
+  line1: 'Secretária sem treinamento não vende.',
   line2: 'Tira pedido.',
   lead: 'Ela agenda quem já queria comprar, quem já tinha dinheiro e quem respondeu na hora.\nTodo o resto fica parado no WhatsApp.',
 } as const
