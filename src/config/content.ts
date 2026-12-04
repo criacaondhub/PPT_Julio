@@ -91,9 +91,17 @@ export const QUEM_SOU = {
     { value: '30', label: 'pessoas no time' },
   ],
   clientsLabel: 'Já fechei negócio com',
-  clients: ['Grupo Carrefour Brasil', 'Makita', 'Vetnil', 'Qiagen'],
+  // Logos em branco sobre o fundo escuro. `mono`: o arquivo é colorido e recebe filtro para branco.
+  // Makita usa uma cópia sem a caixa vermelha (makita-logo-branco.svg); Vetnil já é branco.
+  // `height`: altura em px do palco, ajustada para os quatro terem o mesmo peso visual.
+  clients: [
+    { name: 'Grupo Carrefour Brasil', logo: 'assets/carrefour-logo-1.svg', height: 56, mono: true },
+    { name: 'Makita', logo: 'assets/makita-logo-branco.svg', height: 46, mono: false },
+    { name: 'Vetnil', logo: 'assets/Vetnil_idIeOavBCd_0.png', height: 28, mono: false },
+    { name: 'Qiagen', logo: 'assets/Qiagen_Logo.svg', height: 56, mono: true },
+  ],
   experts: [
-    { name: 'Dr. Gustavo\nSá', photo: 'assets/gustavo-sa-anfitriao.webp' },
+    { name: 'Dr. Gustavo Sá', photo: 'assets/gustavo-sa-anfitriao.webp' },
     { name: 'Dr. Rafael\nUltramar', photo: 'assets/rafael-ultramar.jpg' },
     { name: 'El Professor\nda Oratória', photo: 'assets/el-professor-oratoria.jpg' },
     { name: 'Marcelo\nToledo', photo: 'assets/marcelo-toledo.jpg' },

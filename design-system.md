@@ -231,6 +231,9 @@ Todas em `public/assets/`. Caminho no código sem barra inicial: `src="assets/ar
 | `el-professor-oratoria.jpg` | 256×256 | arquivo da palestra | 3 `quem-sou` | Avatar |
 | `marcelo-toledo.jpg` | 256×256 | arquivo da palestra | 3 `quem-sou` | Avatar |
 | `rafael-ultramar.jpg` | 150×150 | enviada pelo usuário | 3 `quem-sou` | Avatar |
+| `carrefour-logo-1.svg`, `Qiagen_Logo.svg` | vetor | enviados pelo usuário | 3 `quem-sou` (faixa de clientes) | Logo — coloridos, exibidos em branco via filtro |
+| `makita-logo-branco.svg` | vetor | derivado de `makita-logo-1.svg` (sem a caixa vermelha) | 3 `quem-sou` | Logo branco |
+| `Vetnil_idIeOavBCd_0.png` | 820×145 | enviado pelo usuário | 3 `quem-sou` | Logo (já branco) |
 | `logo-plano2027-branco.webp` | 1000×429, fundo transparente | site | 1 `cover` e 33 `encerramento` | Logo |
 | `logo-plano2027-azul.webp` | 1000×429, fundo transparente | site | Slides claros, se usado como marca de rodapé (opcional) | Logo |
 

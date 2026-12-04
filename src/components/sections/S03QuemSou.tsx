@@ -8,6 +8,7 @@ import { Rise } from '@/components/ui/Rise'
 import { Slide } from '@/components/ui/Slide'
 import { QUEM_SOU } from '@/config/content'
 import { EASE } from '@/lib/motion'
+import { cn } from '@/lib/utils'
 
 const PHOTO_MASK =
   'linear-gradient(to right, #000 62%, transparent 100%), linear-gradient(to top, transparent 0%, #000 16%)'
@@ -66,12 +67,17 @@ export function S03QuemSou() {
           ))}
         </div>
 
-        <div className="flex items-center gap-2.5">
-          <p className="mr-2 text-caption text-on-dark/60">{clientsLabel}</p>
+        {/* Faixa de logos dos clientes, todos em branco */}
+        <div className="flex items-center gap-11">
+          <p className="text-caption text-on-dark/60">{clientsLabel}</p>
           {clients.map((c) => (
-            <p key={c} className="rounded-pill border border-on-dark/20 bg-on-dark/5 px-4 py-1.5 text-caption font-semibold whitespace-nowrap text-on-dark">
-              {c}
-            </p>
+            <img
+              key={c.name}
+              src={c.logo}
+              alt={c.name}
+              className={cn('w-auto opacity-85', c.mono && 'brightness-0 invert')}
+              style={{ height: c.height }}
+            />
           ))}
         </div>
 
