@@ -3,7 +3,7 @@ import { Slide } from '@/components/ui/Slide'
 import { SlideHeader } from '@/components/ui/SlideHeader'
 import { ANAMNESE } from '@/config/content'
 
-/** 16 · SPIN: a anamnese da venda — Claro. Destaque na Implicação, "a pergunta que gera urgência" (notas). */
+/** 16 · SPIN: a anamnese da venda — Claro (as quatro letras com o mesmo peso) */
 export function S16Anamnese() {
   const { title, lead, letters } = ANAMNESE
 
@@ -11,7 +11,7 @@ export function S16Anamnese() {
     <Slide surface="light">
       <SlideHeader title={title} lead={lead} />
       <div className="mt-heading">
-        <LetterCards letters={letters} focus="Implicação" />
+        <LetterCards letters={letters} />
       </div>
     </Slide>
   )
