@@ -6,13 +6,24 @@ import { RichText } from './RichText'
 import { Rise } from './Rise'
 import { useTone } from './tone'
 
-/** Linha acima do título: traço curto + rótulo em caixa alta, na cor de destaque. */
-export function Eyebrow({ children, className }: { children: ReactNode; className?: string }) {
+/**
+ * Linha acima do título: traço curto + rótulo em caixa alta, na cor de destaque.
+ * `centered`: traço dos dois lados, para composições centralizadas.
+ */
+export function Eyebrow({ children, className, centered }: { children: ReactNode; className?: string; centered?: boolean }) {
   const t = useTone()
   return (
-    <p className={cn('flex items-center gap-4 text-label font-semibold uppercase', t.accent, className)}>
+    <p
+      className={cn(
+        'flex items-center gap-4 text-label font-semibold uppercase',
+        centered && 'justify-center',
+        t.accent,
+        className,
+      )}
+    >
       <span className="h-[3px] w-10 rounded-pill bg-current" aria-hidden />
       {children}
+      {centered && <span className="h-[3px] w-10 rounded-pill bg-current" aria-hidden />}
     </p>
   )
 }

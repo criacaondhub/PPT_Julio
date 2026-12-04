@@ -6,23 +6,23 @@ import { Eyebrow } from '@/components/ui/SlideHeader'
 import { TIRAR_PEDIDO } from '@/config/content'
 import { toParts } from '@/lib/headline'
 
-/** 14 · Secretária sem treinamento não vende. Tira pedido. — Claro (frase de impacto) */
+/** 14 · Secretária sem treinamento não vende. TIRA PEDIDO. — Claro (frase de impacto, centralizada) */
 export function S14TirarPedido() {
   const { eyebrow, line1, line2, lead } = TIRAR_PEDIDO
 
   return (
     <Slide surface="light">
-      <div className="my-auto">
+      <div className="my-auto text-center">
         <Rise base={0.1}>
-          <Eyebrow>{eyebrow}</Eyebrow>
+          <Eyebrow centered>{eyebrow}</Eyebrow>
         </Rise>
 
-        {/* H2 em duas linhas (quebra definida no content.ts) */}
         <RevealHeadline as="h2" parts={toParts(line1)} className="mt-8 text-h2 text-text" delay={0.2} gap={0.05} />
+        {/* Caixa alta por estilo (o texto no content.ts continua como no roteiro) */}
         <RevealHeadline
           as="p"
           parts={[{ text: line2, highlight: true }]}
-          className="mt-3 text-display font-semibold"
+          className="mt-3 text-display font-semibold tracking-[-0.02em] uppercase"
           highlightClassName="text-accent"
           delay={0.75}
         />
