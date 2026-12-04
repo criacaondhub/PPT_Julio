@@ -24,6 +24,11 @@ export const DECK = {
   title: 'Como aumentar sua taxa de conversão — Plano 2027',
 } as const
 
+/** Selo dos slides que a plateia pode fotografar (17, 19, 25, 26, 27). */
+export const PHOTO_SEAL = {
+  label: 'Pode tirar foto',
+} as const
+
 const SPEAKER = {
   name: 'Júlio Lara',
   role: 'CEO e fundador da Nova Dimensão',

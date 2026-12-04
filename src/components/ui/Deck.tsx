@@ -155,7 +155,7 @@ export function Deck({ slides }: { slides: SlideDef[] }) {
       onClick={onClick}
     >
       <Stage>
-        <AnimatePresence initial={false}>
+        <AnimatePresence>
           <motion.div
             key={current.id}
             className="absolute inset-0"

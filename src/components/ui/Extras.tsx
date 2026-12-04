@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion'
+import { useId } from 'react'
 import { TbCamera, TbChecks } from 'react-icons/tb'
+import { PHOTO_SEAL } from '@/config/content'
 import { EASE } from '@/lib/motion'
 import { cn } from '@/lib/utils'
 import { useSurface } from './deck-context'
@@ -17,8 +19,89 @@ export function Source({ text }: { text: string }) {
   )
 }
 
+const SEAL_RADIUS = 78
+const SEAL_CIRCLE = `M100,100 m-${SEAL_RADIUS},0 a${SEAL_RADIUS},${SEAL_RADIUS} 0 1,1 ${SEAL_RADIUS * 2},0 a${SEAL_RADIUS},${SEAL_RADIUS} 0 1,1 -${SEAL_RADIUS * 2},0`
+
+/**
+ * Selo em contorno, sem preenchimento: texto circular girando, anel tracejado
+ * girando no sentido contrário e "flash" periódico da câmera.
+ */
+function PhotoSealOutline() {
+  const surface = useSurface()
+  const pathId = `seal-${useId().replace(/:/g, '')}`
+  const onLight = surface === 'light'
+  const ink = onLight ? 'text-accent' : 'text-accent-on-dark'
+  const ring = onLight ? 'text-accent/30' : 'text-on-dark/25'
+  const label = `${PHOTO_SEAL.label} • ${PHOTO_SEAL.label} • `
+
+  return (
+    <motion.div
+      className={cn('absolute top-16 right-0 size-[200px]', ink)}
+      initial={{ opacity: 0, scale: 0.6 }}
+      animate={{ opacity: 1, scale: 1 }}
+      transition={{ duration: 0.7, ease: EASE, delay: 0.6 }}
+      role="img"
+      aria-label={`${PHOTO_SEAL.label} deste slide`}
+    >
+      {/* Anel externo fino */}
+      <svg viewBox="0 0 200 200" className={cn('absolute inset-0', ring)} aria-hidden>
+        <circle cx="100" cy="100" r="98" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      </svg>
+
+      {/* Texto circular girando */}
+      <motion.svg
+        viewBox="0 0 200 200"
+        className="absolute inset-0"
+        initial={{ rotate: 0 }}
+        animate={{ rotate: 360 }}
+        transition={{ duration: 16, ease: 'linear', repeat: Infinity }}
+        aria-hidden
+      >
+        <defs>
+          <path id={pathId} d={SEAL_CIRCLE} />
+        </defs>
+        <text className="fill-current font-mono font-semibold uppercase" style={{ fontSize: 20 }}>
+          <textPath href={`#${pathId}`} textLength={2 * Math.PI * SEAL_RADIUS - 2} lengthAdjust="spacing">
+            {label}
+          </textPath>
+        </text>
+      </motion.svg>
+
+      {/* Anel tracejado girando no sentido contrário */}
+      <motion.svg
+        viewBox="0 0 200 200"
+        className="absolute inset-0"
+        initial={{ rotate: 0 }}
+        animate={{ rotate: -360 }}
+        transition={{ duration: 24, ease: 'linear', repeat: Infinity }}
+        aria-hidden
+      >
+        <circle cx="100" cy="100" r="56" fill="none" stroke="currentColor" strokeWidth="2" strokeDasharray="6 7" opacity="0.6" />
+      </motion.svg>
+
+      {/* Câmera com flash */}
+      <span className="absolute inset-0 grid place-items-center" aria-hidden>
+        <motion.span
+          className="absolute size-[88px] rounded-pill bg-current"
+          initial={{ opacity: 0, scale: 0.5 }}
+          animate={{ opacity: [0, 0.35, 0], scale: [0.5, 1.15, 1.35] }}
+          transition={{ duration: 0.7, ease: 'easeOut', repeat: Infinity, repeatDelay: 2.5, delay: 1.4 }}
+        />
+        <motion.span
+          className="relative"
+          animate={{ scale: [1, 0.86, 1] }}
+          transition={{ duration: 0.35, ease: 'easeOut', repeat: Infinity, repeatDelay: 2.85, delay: 1.4 }}
+        >
+          <TbCamera className="size-14" />
+        </motion.span>
+      </span>
+    </motion.div>
+  )
+}
+
 /** Selo "Pode tirar foto" — canto superior direito do container. */
-export function PhotoSeal() {
+export function PhotoSeal({ variant = 'filled' }: { variant?: 'filled' | 'outline' }) {
+  if (variant === 'outline') return <PhotoSealOutline />
   return (
     <motion.div
       className="absolute top-16 right-0 grid size-[200px] place-items-center overflow-hidden rounded-pill border-4 border-dashed border-on-dark/60 bg-(image:--gradient-accent) text-on-dark shadow-btn-accent"

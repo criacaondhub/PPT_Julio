@@ -13,7 +13,7 @@ Isto é uma **apresentação de slides web**, não uma landing page. Leia esta s
 | Item | Definição |
 |---|---|
 | Unidade de construção | Cada **slide** é uma "seção" do fluxo do Agente 2 (um componente por slide em `src/components/sections/`). Total: 33 slides, na ordem do arquivo de referência. |
-| Palco (stage) | Tela fixa de **1920 × 1080 px** (16:9). Escala com `transform: scale(min(larguraJanela/1920, alturaJanela/1080))`, centralizada. Área fora do palco (letterbox) na cor `text` (`#0A0A0A`). |
+| Palco (stage) | Referência de **1920 × 1080 px** (16:9), **adaptável para preencher a tela inteira** (definido pelo usuário em 2026-12-04). Em telas mais largas a altura fica em 1080 e a largura cresce; em telas mais altas (16:10, 4:3) a largura fica em 1920 e a altura cresce. O conteúdo continua centralizado no container (1440/1680px); só margens e fundos crescem. Faixa de adaptação: de 4:3 a 21:9. Fora dela (ex.: celular em pé), sobra faixa na cor `text` (`#0A0A0A`). |
 | Unidades | Todos os valores deste documento são **px do palco**. Não usar `vw`, `vh` nem `clamp()` dentro do slide — o palco é escalado inteiro, e unidades de viewport quebram a proporção. |
 | Mobile | Atendido pela escala do palco: no celular o slide encolhe inteiro, sem reorganizar o layout. A regra "mobile-first" do Agente 2 se traduz aqui em: **nenhum elemento ultrapassa os limites do palco** e não há overflow horizontal na página. |
 | Rolagem | Slides não rolam. **Lenis não se aplica** à navegação. |
