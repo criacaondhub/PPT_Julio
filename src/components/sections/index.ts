@@ -54,7 +54,7 @@ export const SLIDES: SlideDef[] = [
   { id: 'ficha', surface: 'dark', steps: 0, Component: S17Ficha },
   { id: 'no-show', surface: 'light', steps: 2, Component: S18NoShow },
   { id: 'confirmacao', surface: 'light', steps: 0, Component: S19Confirmacao },
-  { id: 'modelo', surface: 'light', steps: 0, Component: S20Modelo },
+  { id: 'modelo', surface: 'light', steps: 6, Component: S20Modelo },
   { id: 'vou-pensar-maos', surface: 'dark', steps: 1, Component: S21VouPensarMaos },
   { id: 'vou-pensar', surface: 'light', steps: 0, Component: S22VouPensar },
   { id: 'provocacao', surface: 'dark', steps: 2, Component: S23Provocacao },
